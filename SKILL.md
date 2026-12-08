@@ -230,6 +230,25 @@ Then a ranked table grouped by evidence strength:
 Always write the files, and say where. Default to `./runs/<handle>/` with the raw
 jsonl, the filter spec, the filtered CSVs and a markdown writeup.
 
+## Optional next stage: 365-signal screening and deep review
+
+Once Stage 2 produces a tight filtered CSV (`out.csv`), you can pass those leads into
+the repository's 365-signal decision engine (`decision_system/`) and Stage 5 evidence
+review (`decision_system/review/SKILL.md`):
+
+```bash
+python3 "$XNS/scripts/prepare_profiles.py" \
+  ./runs/<handle>/out.csv --raw-jsonl ./runs/<handle>/following.jsonl --out-dir ./runs/<handle>/profiles
+python3 "$XNS/decision_system/screen_leads.py" \
+  ./runs/<handle>/profiles/manifest.csv --data-dir ./runs/<handle>/profiles --set x-scout --out ./runs/<handle>/results
+python3 "$XNS/decision_system/bucket_signals.py" \
+  ./runs/<handle>/results --data-dir ./runs/<handle>/profiles --set x-scout --no-summary
+```
+
+For final shortlist evaluation, hand off top leads to the `ef-candidate-review` skill
+in `decision_system/review/SKILL.md` and validate structured reports with
+`decision_system/review/scripts/validate_review.py`.
+
 ## Step 7: state coverage honestly
 
 Close every run with the real limits:

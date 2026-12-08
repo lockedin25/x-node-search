@@ -1,0 +1,10 @@
+{
+ "description": "Campus visit: keep only current students. Eliminates anyone who has already graduated and stops deprioritising students enrolled beyond July 2027.",
+ "extends": "default",
+ "remove": [
+  "C1"
+ ],
+ "add": [
+  "CV1"
+ ]
+}

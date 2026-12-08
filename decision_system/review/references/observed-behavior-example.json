@@ -1,0 +1,103 @@
+{
+  "candidate_id": "stable-profile-id",
+  "name": "Example",
+  "review_date": "2026-11-16",
+  "information_cutoff": "2026-11-16",
+  "stage": "profile",
+  "identity_confidence": "high",
+  "band": "priority_review",
+  "confidence": "low",
+  "overall_tier": "unrated",
+  "readiness": "unknown",
+  "role_fit": "CTO evidence",
+  "stated_role_preference": "unknown",
+  "ef_fit": {
+    "status": "unknown",
+    "rationale": "Program value not established",
+    "evidence_ids": []
+  },
+  "peer_group": "Comparable engineers with responsibility for this class of system; rarity unestablished",
+  "evidence": [
+    {
+      "id": "E1",
+      "claim": "Personally resolved a hard systems tradeoff in a technical interview",
+      "kind": "observed_behavior",
+      "source": "synthetic interviewer task record",
+      "locator": "task 1",
+      "event_date": "2026-11-01",
+      "available_date": "2026-11-01",
+      "retrieved_date": "2026-11-16",
+      "verification": "directly_observed",
+      "achievement_id": "A1",
+      "limits": "Synthetic fixture, not an applicant assessment"
+    }
+  ],
+  "dimensions": {
+    "ertp": {
+      "rating": "unknown",
+      "evidence_ids": [],
+      "confidence": "low",
+      "rationale": "No individual contribution verified"
+    },
+    "agency": {
+      "rating": "unknown",
+      "evidence_ids": [],
+      "confidence": "low",
+      "rationale": "Not observed"
+    },
+    "drive": {
+      "rating": "unknown",
+      "evidence_ids": [],
+      "confidence": "low",
+      "rationale": "Not observed"
+    },
+    "learning": {
+      "rating": "unknown",
+      "evidence_ids": [],
+      "confidence": "low",
+      "rationale": "Not observed"
+    },
+    "clarity": {
+      "rating": "unknown",
+      "evidence_ids": [],
+      "confidence": "low",
+      "rationale": "Not observed"
+    },
+    "technical": {
+      "rating": 3,
+      "evidence_ids": [
+        "E1"
+      ],
+      "confidence": "medium",
+      "rationale": "Observed personal reasoning on a difficult design tradeoff",
+      "primary_evidence_ids": [
+        "E1"
+      ],
+      "primary_support_rationale": "The observer recorded original reasoning and personal resolution of the technical constraint"
+    },
+    "commerciality": {
+      "rating": "unknown",
+      "evidence_ids": [],
+      "confidence": "low",
+      "rationale": "Not observed"
+    },
+    "followership": {
+      "rating": "unknown",
+      "evidence_ids": [],
+      "confidence": "low",
+      "rationale": "Not observed"
+    }
+  },
+  "requirements": [],
+  "bull_case": "Candidate reports a potentially difficult system",
+  "bear_case": "Individual contribution is unresolved",
+  "alternative_explanation": "The reported outcome may describe a team rather than personal ownership",
+  "next_check": {
+    "question": "Show your contribution and the hardest design choice",
+    "if_supported": "Consider priority_review if exceptionalism is established",
+    "if_refuted": "Reassess the technical spike"
+  },
+  "limitations": [
+    "Illustrative shape, not a completed assessment"
+  ]
+}

@@ -1,0 +1,4633 @@
+[
+  {
+    "id": "H1",
+    "family": "H",
+    "original_kind": "hard",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "H2",
+    "family": "H",
+    "original_kind": "hard",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "H3",
+    "family": "H",
+    "original_kind": "hard",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "H4",
+    "family": "H",
+    "original_kind": "hard",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "H5",
+    "family": "H",
+    "original_kind": "hard",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "C1",
+    "family": "C",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": "What actual availability constraints does current study create for the specified cohort? Use direct participation evidence and current policy, not the historical date."
+  },
+  {
+    "id": "C2",
+    "family": "C",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "C3",
+    "family": "C",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "C4",
+    "family": "C",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "C5",
+    "family": "C",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "C6",
+    "family": "C",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O1",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O2",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O3",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O4",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O5",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O6",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O7",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O8",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O9",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "O10",
+    "family": "O",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P1",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P1a",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P2",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P3",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P4",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P5",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P6",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P7",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P8",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": "What original technical research did the person personally complete, and what depth does it establish? Do not use a fixed PhD completion year."
+  },
+  {
+    "id": "P9",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P10",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P11",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P12",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P13",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P14",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P15",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "followership"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P16",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P17",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P18",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P19",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P20",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P21",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P22",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P23",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P24",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P25",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P26",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P27",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P28",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": null,
+    "professional_prompt": "What dated increases in responsibility or personally owned outcomes demonstrate continued outperformance? Ignore youngest claims and inferred age."
+  },
+  {
+    "id": "P29",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P30",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P31",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P32",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P33",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "clarity"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P34",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P35",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P36",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": "What availability and participation constraints does the person state for the current cohort? No graduation-year preference or dropout bonus."
+  },
+  {
+    "id": "P37",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": "What participation or relocation arrangements are possible under the current cohort brief? Location is logistics, not a founder-quality bonus."
+  },
+  {
+    "id": "P38",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "drive"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "P39",
+    "family": "P",
+    "original_kind": "preference",
+    "dimensions": [
+      "learning"
+    ],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CV1",
+    "family": "CV",
+    "original_kind": "hard",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS1",
+    "family": "OS",
+    "original_kind": "info",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS2",
+    "family": "OS",
+    "original_kind": "override",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OS1": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "ED1",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED2",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED3",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED4",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED5",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED6",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED7",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED8",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED9",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": null,
+    "professional_prompt": "What difficult learning or work was completed, with what ownership and evidence? Ignore starting-university age."
+  },
+  {
+    "id": "ED10",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED11",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED12",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED13",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED14",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED15",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED16",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "EA1",
+    "family": "EA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "EA2",
+    "family": "EA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "EA3",
+    "family": "EA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "EA4",
+    "family": "EA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "EA5",
+    "family": "EA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "EA6",
+    "family": "EA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "EA7",
+    "family": "EA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP1",
+    "family": "CP",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP2",
+    "family": "CP",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "O2": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "CP3",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP4",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP5",
+    "family": "CP",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "CP6": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "CP6",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP7",
+    "family": "CP",
+    "original_kind": "override",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP8",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP9",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP10",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP11",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP12",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "clarity"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP13",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP14",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "clarity"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP15",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP16",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP17",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP18",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP19",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP20",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS1",
+    "family": "RS",
+    "original_kind": "override",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS2",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS3",
+    "family": "RS",
+    "original_kind": "override",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS4",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS5",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS6",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS7",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS8",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS9",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS10",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS11",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS12",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS13",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS14",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS15",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS3",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS4",
+    "family": "OS",
+    "original_kind": "override",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "O9": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OS5",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS6",
+    "family": "OS",
+    "original_kind": "override",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OS5": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OS7",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS8",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS9",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS10",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS11",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS12",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ0",
+    "family": "OJ",
+    "original_kind": "info",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ1",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ2",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ3",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ],
+      "OJ2": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ4",
+    "family": "OJ",
+    "original_kind": "override",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ],
+      "OJ3": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ5",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ6",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ],
+      "OJ5": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ7",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ8",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ9",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ10",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ11",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ12",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ13",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK0",
+    "family": "HK",
+    "original_kind": "info",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "HK1",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK2",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK3",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK4",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK5",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK6",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK7",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK8",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK9",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK10",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "FT1",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT2",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT3",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT4",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT5",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT6",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT7",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT8",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT9",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT10",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT11",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA1",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA2",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA3",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA4",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA5",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA6",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA7",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA8",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA9",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA10",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA11",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA12",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA13",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA14",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA15",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA16",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA17",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM1",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM2",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM3",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM4",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM5",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM6",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM7",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM8",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM9",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM10",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD1",
+    "family": "FD",
+    "original_kind": "override",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD2",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD3",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD4",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD5",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD6",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD7",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD8",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "O6": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "LD1",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD2",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD3",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD4",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD5",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "LD4": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "LD6",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD7",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD8",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD9",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD10",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "LD11",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": null,
+    "professional_prompt": "What did the person actually lead, who chose to follow, and what changed? Do not use years since graduation as a bonus."
+  },
+  {
+    "id": "LD12",
+    "family": "LD",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "TR0",
+    "family": "TR",
+    "original_kind": "info",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "TR1",
+    "family": "TR",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "TR0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "TR2",
+    "family": "TR",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "TR0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "TR3",
+    "family": "TR",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "TR0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "TR4",
+    "family": "TR",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "TR0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "TR5",
+    "family": "TR",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "TR0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "TR6",
+    "family": "TR",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "TR0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "TR7",
+    "family": "TR",
+    "original_kind": "preference",
+    "dimensions": [
+      "followership"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "TR0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "PG1",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG2",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG3",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG4",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG5",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG6",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG7",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG8",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG9",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG10",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG11",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE1",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE2",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE3",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE4",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE5",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE6",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE7",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "DT0",
+    "family": "DT",
+    "original_kind": "info",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": null,
+    "professional_prompt": "What did the person independently accomplish, and what resources were actually available for this work? No background or hardship rating."
+  },
+  {
+    "id": "DT1",
+    "family": "DT",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": {
+      "DT0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": "What technical or commercial outcome did the person personally achieve? Evaluate the work rather than institution-to-institution prestige distance."
+  },
+  {
+    "id": "DT2",
+    "family": "DT",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": {
+      "DT0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": "What substantive work did the person teach themselves to build, and how is ownership established?"
+  },
+  {
+    "id": "DT3",
+    "family": "DT",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": {
+      "DT0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "DT4",
+    "family": "DT",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": {
+      "DT0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": "What self-initiated commercial work did the person do? Evaluate ownership and customer learning, not the need to fund education or age at earning."
+  },
+  {
+    "id": "UC1",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC2",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC3",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC4",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC5",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC6",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC7",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC8",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC9",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU1",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU2",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "AU1": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "AU3",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU4",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "AU3": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "AU5",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU6",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [
+      "clarity",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU7",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [
+      "clarity"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU8",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU9",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [
+      "clarity"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU10",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU11",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU12",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU13",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ME1",
+    "family": "ME",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ME2",
+    "family": "ME",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ME3",
+    "family": "ME",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": null,
+    "professional_prompt": "What operating decisions and outcomes did the person personally own in the business? Family ownership is neither positive nor negative."
+  },
+  {
+    "id": "ME4",
+    "family": "ME",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ME5",
+    "family": "ME",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ME6",
+    "family": "ME",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ME7",
+    "family": "ME",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RD1",
+    "family": "RD",
+    "original_kind": "info",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RD2",
+    "family": "RD",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": null,
+    "professional_prompt": "What professional responsibilities and outcomes provide the right comparison group? Do not prefer a fixed range of years after a degree."
+  },
+  {
+    "id": "RD3",
+    "family": "RD",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RD4",
+    "family": "RD",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RD5",
+    "family": "RD",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN1",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN2",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN3",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN4",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN5",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN6",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN7",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN8",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN9",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": "What founding intent and timing does the person state? Employment interest affects readiness only, not ability or integrity."
+  },
+  {
+    "id": "AN10",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": "What owned outcomes are established relative to actual professional responsibility? Experience length and seniority alone are not negatives."
+  },
+  {
+    "id": "INF1",
+    "family": "INF",
+    "original_kind": "info",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED17",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED18",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED19",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED20",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "ED21",
+    "family": "ED",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP21",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP22",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp",
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CP23",
+    "family": "CP",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS16",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RS17",
+    "family": "RS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS13",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OS14",
+    "family": "OS",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "OJ14",
+    "family": "OJ",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OJ0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK11",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "HK12",
+    "family": "HK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "HK0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "FT12",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT13",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT14",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT15",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FT16",
+    "family": "FT",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA18",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA19",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [
+      "clarity"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CA20",
+    "family": "CA",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "CM11",
+    "family": "CM",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD9",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "FD10",
+    "family": "FD",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE8",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE9",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE10",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "VE11",
+    "family": "VE",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency",
+      "learning"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC10",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "UC11",
+    "family": "UC",
+    "original_kind": "preference",
+    "dimensions": [
+      "agency"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "DT5",
+    "family": "DT",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Use concrete work, opportunity and constraints only; do not score age, family status, hardship, wealth or inferred socioeconomic background.",
+    "ask_if_original": {
+      "DT0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": "What substantive technical or commercial work did the person personally achieve? Education route is not a bonus or penalty."
+  },
+  {
+    "id": "AU14",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AU15",
+    "family": "AU",
+    "original_kind": "preference",
+    "dimensions": [
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "PG12",
+    "family": "PG",
+    "original_kind": "preference",
+    "dimensions": [
+      "ertp"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "RD6",
+    "family": "RD",
+    "original_kind": "info",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN11",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN12",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN13",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN14",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN15",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN16",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "AN17",
+    "family": "AN",
+    "original_kind": "conditional",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "INF2",
+    "family": "INF",
+    "original_kind": "info",
+    "dimensions": [],
+    "use": "manual_interpretation",
+    "note": "Read exact definition and assign relevant dimension; no automatic override.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "KN0",
+    "family": "KN",
+    "original_kind": "info",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "KN1",
+    "family": "KN",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "KN0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "KN2",
+    "family": "KN",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "KN0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "KN3",
+    "family": "KN",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "KN0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "KN4",
+    "family": "KN",
+    "original_kind": "override",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "KN0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "KN5",
+    "family": "KN",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "KN0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "KN6",
+    "family": "KN",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "KN7",
+    "family": "KN",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "KN0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "KN8",
+    "family": "KN",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "commerciality"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "KN0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "KN9",
+    "family": "KN",
+    "original_kind": "info",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "KN10",
+    "family": "KN",
+    "original_kind": "conditional",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "manual_interpretation",
+    "note": "Not an automatic negative. Require affirmative relevant behavior; unknown does not fail.",
+    "ask_if_original": {
+      "KN0": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "IK1",
+    "family": "IK",
+    "original_kind": "info",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": "If the current brief is an IIT Kanpur campus campaign, verify current enrollment for logistics only. Do not score graduation year or infer age."
+  },
+  {
+    "id": "IK2",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK3",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [],
+    "use": "archival_only",
+    "note": "Sensitive trait, early-start age proxy, or sensitive-background family; exclude from judgment. Use separate professional evidence if available.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK4",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK5",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK6",
+    "family": "IK",
+    "original_kind": "override",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "IK5": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "IK7",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK8",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK9",
+    "family": "IK",
+    "original_kind": "override",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": {
+      "OS1": [
+        "Yes"
+      ]
+    },
+    "professional_prompt": null
+  },
+  {
+    "id": "IK10",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK11",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK12",
+    "family": "IK",
+    "original_kind": "info",
+    "dimensions": [],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK13",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK14",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical",
+      "clarity"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK15",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK16",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "technical"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IK17",
+    "family": "IK",
+    "original_kind": "preference",
+    "dimensions": [
+      "drive"
+    ],
+    "use": "evidence_prompt",
+    "note": "Check ownership, scope and independence. No point for a Yes answer.",
+    "ask_if_original": null,
+    "professional_prompt": null
+  },
+  {
+    "id": "IB1",
+    "family": "IB",
+    "original_kind": "info",
+    "dimensions": [],
+    "use": "current_brief_required",
+    "note": "Historical eligibility or logistics prompt; verify current requirement. Never infer age from education dates.",
+    "ask_if_original": null,
+    "professional_prompt": "If the current brief is an IIT Bombay campus campaign, verify current enrollment for logistics only. Do not score graduation year or infer age."
+  }
+]

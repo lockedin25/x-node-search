@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Borrowing the Scouts: X Following-Graph Scouting &amp; 365-Signal Decision System</title>
+<style>
+  @page {
+    size: A4;
+    margin: 15mm 16mm 16mm 16mm;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.5;
+    color: #1e293b;
+    background: #ffffff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .header-banner {
+    border-top: 4px solid #0f766e;
+    border-bottom: 1px solid #cbd5e1;
+    padding: 14px 0 14px 0;
+    margin-bottom: 16px;
+  }
+
+  .eyebrow {
+    font-size: 7.8pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0f766e;
+    margin-bottom: 6px;
+  }
+
+  h1 {
+    font-size: 19pt;
+    line-height: 1.18;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+  }
+
+  .subtitle {
+    font-size: 10.2pt;
+    line-height: 1.45;
+    color: #475569;
+    margin: 0 0 10px 0;
+  }
+
+  .meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 8.2pt;
+    color: #475569;
+  }
+
+  .meta-pill {
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    padding: 3px 8px;
+    color: #334155;
+  }
+
+  .meta-pill strong {
+    color: #0f172a;
+  }
+
+  h2 {
+    font-size: 12.6pt;
+    font-weight: 750;
+    color: #0f172a;
+    margin: 18px 0 7px 0;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid #e2e8f0;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 10.3pt;
+    font-weight: 700;
+    color: #0f766e;
+    margin: 12px 0 5px 0;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin: 0 0 8px 0;
+  }
+
+  ul, ol {
+    margin: 4px 0 10px 0;
+    padding-left: 18px;
+  }
+
+  li {
+    margin-bottom: 4px;
+  }
+
+  code {
+    font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-size: 8.3pt;
+    background: #f1f5f9;
+    color: #0f172a;
+    padding: 1px 4px;
+    border-radius: 3px;
+    border: 1px solid #e2e8f0;
+  }
+
+  pre {
+    font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-size: 7.7pt;
+    line-height: 1.42;
+    background: #f8fafc;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-left: 3px solid #334155;
+    border-radius: 5px;
+    padding: 9px 11px;
+    margin: 7px 0 11px 0;
+    white-space: pre-wrap;
+    word-break: break-word;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  pre code {
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: inherit;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 12px 0;
+    font-size: 8.6pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  th {
+    background: #f1f5f9;
+    color: #0f172a;
+    font-weight: 700;
+    text-align: left;
+    padding: 6px 8px;
+    border: 1px solid #cbd5e1;
+  }
+
+  td {
+    padding: 5.5px 8px;
+    border: 1px solid #cbd5e1;
+    vertical-align: top;
+  }
+
+  tr:nth-child(even) td {
+    background: #fafbfc;
+  }
+
+  .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .callout {
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    border-left: 4px solid #0f766e;
+    border-radius: 5px;
+    padding: 9px 12px;
+    margin: 9px 0 11px 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .callout.amber {
+    background: #fffbeb;
+    border-color: #fde68a;
+    border-left-color: #d97706;
+  }
+
+  .callout-title {
+    font-weight: 700;
+    font-size: 8.8pt;
+    color: #0f172a;
+    margin-bottom: 3px;
+  }
+
+  .diagram-box {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 10px 10px 6px 10px;
+    margin: 9px 0 12px 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .diagram-caption {
+    font-size: 8pt;
+    color: #64748b;
+    margin-top: 4px;
+    text-align: center;
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 8px 0 11px 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .card {
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 9px 11px;
+    background: #f8fafc;
+  }
+
+  .card h4 {
+    margin: 0 0 5px 0;
+    font-size: 9.2pt;
+    color: #0f172a;
+  }
+
+  .card ul {
+    margin: 0;
+    padding-left: 16px;
+    font-size: 8.6pt;
+  }
+
+  .section-block {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .page-start {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .footer-note {
+    margin-top: 14px;
+    padding-top: 8px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 8pt;
+    color: #64748b;
+  }
+</style>
+</head>
+<body>
+
+  <div class="header-banner">
+    <div class="eyebrow">Entrepreneur First Internal Scouting Notes</div>
+    <h1>Borrowing the Scouts: Finding Unknown Outliers via the X Following Graph and a 365-Signal Decision System</h1>
+    <p class="subtitle">Operator how-to notes for pulling public X attention graphs at full coverage, filtering down to local builders, screening across 365 falsifiable founder signals, and auditing candidates without pedigree bias or personally identifiable information.</p>
+    <div class="meta-bar">
+      <div class="meta-pill"><strong>Repository:</strong> https://github.com/lockedin25/x-node-search</div>
+      <div class="meta-pill"><strong>Pipeline:</strong> 5 Stages (Python 3.10+ stdlib, twitter-cli, OpenRouter Decisions)</div>
+      <div class="meta-pill"><strong>Scope:</strong> Open-source tooling, zero PII</div>
+    </div>
+  </div>
+
+  <h2>1. The scouting thesis: borrow the scouts who already did the work</h2>
+  <p>Some of the strongest unannounced founders have already been discovered by sharp scouts, VCs, frontier lab leads, and prolific operators long before a seed round or press release. Their private CRM notes and group chats stay hidden, yet a meaningful slice of their attention graph sits in public on X.</p>
+  <p>When someone like Marc Andreessen (<code>@pmarca</code>), a frontier lab researcher, or an active seed investor hits Follow on an unknown 135-follower engineer, that follow is a public trace of an asymmetric discovery. Browsing their following list in a web client fails quickly because top nodes follow 5,000 to 35,000 accounts. Pulling the complete graph and running it through a structured signal engine converts that noisy list into a repeatable EF sourcing channel.</p>
+
+  <div class="callout">
+    <div class="callout-title">Core mental model: follow = discovery prior, never endorsement</div>
+    Publicly following someone only tells you the seed node paid attention once. The pipeline uses that graph merely to shrink the search space from hundreds of millions of X profiles to a few thousand interesting accounts. Everything that earns an EF interview comes from downstream evidence of building, shipping, and independent agency.
+  </div>
+
+  <h2>2. Why X, compared to LinkedIn and inbound forms</h2>
+  <p>Inbound forms capture people who already want an accelerator today. LinkedIn reflects credentials months after a job switch or graduation. X exposes live technical slope while an unknown builder is still mid-project.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 18%;">Dimension</th>
+        <th style="width: 26%;">Inbound application forms</th>
+        <th style="width: 28%;">LinkedIn profiles and search</th>
+        <th style="width: 28%;">X public following graph</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Time lag</strong></td>
+        <td>Fires only after the candidate decides to apply</td>
+        <td>Backwards-looking; updated after titles or exits solidify</td>
+        <td>Real-time; reflects what builders ship or benchmark this week</td>
+      </tr>
+      <tr>
+        <td><strong>Who it misses</strong></td>
+        <td>Heads-down builders who rarely fill out accelerator forms</td>
+        <td>Early-career outliers before brand-name employers exist</td>
+        <td>Quiet builders with blank locations or minimal X presence</td>
+      </tr>
+      <tr>
+        <td><strong>Signal type</strong></td>
+        <td>Self-written narrative and application polish</td>
+        <td>Chronological titles and institutional pedigree</td>
+        <td>Public prototypes, technical taste, peer replies, asymmetric follows</td>
+      </tr>
+      <tr>
+        <td><strong>Bottleneck</strong></td>
+        <td>Screening volume and polished prose</td>
+        <td>Keyword spam and title inflation</td>
+        <td>Raw list scale (10k to 35k follows) and noisy free-text bios</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. How the 5-stage pipeline works</h2>
+  <p>The repository connects five stages through inspectable JSONL, JSON, and CSV files. Stages 2 through 5 run on Python 3.10+ standard library with zero third-party pip packages required (Stage 1 uses <code>twitter-cli</code> cookie auth, and Stage 4 calls OpenRouter's structured Decisions endpoint when screening leads at scale).</p>
+
+  <div class="diagram-box">
+    <svg viewBox="0 0 760 220" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="5-Stage X Graph Scouting Architecture">
+      <defs>
+        <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+        </marker>
+      </defs>
+
+      <!-- Row 1: Stages 1 to 3 -->
+      <rect x="8" y="18" width="112" height="72" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/>
+      <text x="64" y="38" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">Seed X Node</text>
+      <text x="64" y="53" text-anchor="middle" font-size="8.2" fill="#475569">@pmarca, VC,</text>
+      <text x="64" y="65" text-anchor="middle" font-size="8.2" fill="#475569">lab lead, founder</text>
+      <text x="64" y="80" text-anchor="middle" font-size="7.5" fill="#0f766e" font-weight="600">500 to 35k follows</text>
+
+      <line x1="120" y1="54" x2="146" y2="54" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+      <rect x="148" y="18" width="136" height="72" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.3"/>
+      <text x="216" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f766e">Stage 1: Graph Pull</text>
+      <text x="216" y="51" text-anchor="middle" font-size="8" fill="#1e293b">run_pull.sh +</text>
+      <text x="216" y="62" text-anchor="middle" font-size="8" fill="#1e293b">pull_following.py</text>
+      <text x="216" y="79" text-anchor="middle" font-size="7.5" fill="#475569">following.jsonl + .state</text>
+
+      <line x1="284" y1="54" x2="310" y2="54" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+      <rect x="312" y="18" width="136" height="72" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.3"/>
+      <text x="380" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f766e">Stage 2: Coarse Filter</text>
+      <text x="380" y="51" text-anchor="middle" font-size="8" fill="#1e293b">filter_accounts.py</text>
+      <text x="380" y="62" text-anchor="middle" font-size="8" fill="#1e293b">+ collision guards</text>
+      <text x="380" y="79" text-anchor="middle" font-size="7.5" fill="#475569">strong / weak CSV</text>
+
+      <line x1="448" y1="54" x2="474" y2="54" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+      <rect x="476" y="18" width="142" height="72" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.3"/>
+      <text x="547" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f766e">Stage 3: Packager</text>
+      <text x="547" y="51" text-anchor="middle" font-size="8" fill="#1e293b">prepare_profiles.py</text>
+      <text x="547" y="62" text-anchor="middle" font-size="8" fill="#1e293b">+ opt-in tweets/GitHub</text>
+      <text x="547" y="79" text-anchor="middle" font-size="7.5" fill="#475569">&lt;handle&gt;.json + manifest</text>
+
+      <!-- Connector down to Row 2 -->
+      <path d="M 618 54 L 688 54 L 688 158 L 622 158" fill="none" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+      <!-- Row 2: Stages 4 to 5 to Human -->
+      <rect x="444" y="122" width="174" height="72" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3"/>
+      <text x="531" y="140" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">Stage 4: 365-Signal Engine</text>
+      <text x="531" y="154" text-anchor="middle" font-size="8" fill="#1e293b">screen_leads.py (respan/span-02)</text>
+      <text x="531" y="165" text-anchor="middle" font-size="8" fill="#1e293b">+ bucket_signals.py</text>
+      <text x="531" y="182" text-anchor="middle" font-size="7.5" fill="#475569">Strong / Signal / Eliminated</text>
+
+      <line x1="444" y1="158" x2="412" y2="158" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+      <rect x="218" y="122" width="192" height="72" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3"/>
+      <text x="314" y="140" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">Stage 5: Deep Evidence Review</text>
+      <text x="314" y="154" text-anchor="middle" font-size="8" fill="#1e293b">ef-candidate-review + lookup_signals</text>
+      <text x="314" y="165" text-anchor="middle" font-size="8" fill="#1e293b">+ validate_review.py (anti-halo)</text>
+      <text x="314" y="182" text-anchor="middle" font-size="7.5" fill="#475569">8-dim dated ledger JSON</text>
+
+      <line x1="218" y1="158" x2="186" y2="158" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+      <rect x="8" y="122" width="176" height="72" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="1.3"/>
+      <text x="96" y="141" text-anchor="middle" font-size="9.5" font-weight="700" fill="#854d0e">Human EF Shortlist</text>
+      <text x="96" y="156" text-anchor="middle" font-size="8" fill="#1e293b">Priority review queue,</text>
+      <text x="96" y="167" text-anchor="middle" font-size="8" fill="#1e293b">verification checks, outreach</text>
+      <text x="96" y="183" text-anchor="middle" font-size="7.5" fill="#92400e" font-weight="600">Humans own final calls</text>
+    </svg>
+    <div class="diagram-caption">Figure 1: End-to-end 5-stage open-source architecture from public X graph capture to validated EF review queues.</div>
+  </div>
+
+  <ul>
+    <li><strong>Stage 1 (Full-graph pull):</strong> <code>twitter following</code> stops at 500 accounts without pagination. <code>pull_following.py</code> queries X's <code>Following</code> GraphQL endpoint directly, checkpoints the cursor atomically to <code>following.jsonl.state</code> after every page, deduplicates by numeric <code>id</code>, and runs under <code>run_pull.sh</code> to sleep and resume across <code>HTTP 429</code> windows.</li>
+    <li><strong>Stage 2 (Coarse filter):</strong> <code>filter_accounts.py</code> grades matches as <code>strong</code> (primary declared location) vs. <code>weak</code> (bio-only or split-location such as <code>SF / BLR</code>), blocks known city collisions via <code>none_of</code> (such as <code>Delhi, New York</code> and <code>Kochi, Japan</code>), and prints the blank-location percentage on every run.</li>
+    <li><strong>Stage 3 (Profile packager):</strong> <code>prepare_profiles.py</code> merges CSV leads and raw JSONL metadata into compact <code>&lt;handle&gt;.json</code> files and <code>manifest.csv</code>. Network enrichment (<code>--fetch-tweets N</code> and <code>--fetch-github</code>) stays off by default for zero-key offline testing.</li>
+    <li><strong>Stage 4 (365-signal decision engine):</strong> <code>screen_leads.py</code> evaluates each profile against any JSON question set in <code>decision_system/questions/sets/</code> using OpenRouter's structured Decisions endpoint (<code>respan/span-02</code>), caching completed rows by question hash (<code>qhash</code>) and evidence sources. <code>bucket_signals.py</code> groups leads into <code>Strong signal</code>, <code>Signal</code>, <code>No signal</code>, <code>Deprioritised</code>, and <code>Eliminated</code>.</li>
+    <li><strong>Stage 5 (Deep evidence review):</strong> The sanitized <code>ef-candidate-review</code> skill builds a chronological, source-bounded ledger across 8 rubric dimensions (<code>ertp</code>, <code>agency</code>, <code>drive</code>, <code>learning</code>, <code>clarity</code>, <code>technical</code>, <code>commerciality</code>, <code>followership</code>) and enforces structural integrity through <code>validate_review.py</code>.</li>
+  </ul>
+
+  <h2 class="page-start">4. Inside the 365-signal decision setup</h2>
+  <p>Asking a general LLM whether a candidate fits EF produces confident essays anchored on university names and big-tech logos. Our decision bank decomposes evaluation into <strong>365 falsifiable signals</strong> spanning <strong>30 families</strong> (<code>6</code> hard gates, <code>24</code> conditional flags, <code>24</code> override spikes, <code>297</code> positive preferences, and <code>14</code> context info prompts).</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 28%;">Functional group</th>
+        <th style="width: 22%;">Signal families</th>
+        <th class="num" style="width: 8%;">Count</th>
+        <th style="width: 42%;">What it surfaces or checks</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Operational gates &amp; readiness</strong></td>
+        <td><code>H</code>, <code>C</code>, <code>RD</code>, <code>CV</code>, <code>INF</code></td>
+        <td class="num">20</td>
+        <td>Funding caps, active equity accelerators, enrollment timing, archetype context</td>
+      </tr>
+      <tr>
+        <td><strong>Global overrides &amp; competitions</strong></td>
+        <td><code>O</code>, <code>CP</code>, <code>EA</code></td>
+        <td class="num">40</td>
+        <td>Science Olympiads, ICPC finals, Codeforces 2100+, A* first-author papers, early spikes</td>
+      </tr>
+      <tr>
+        <td><strong>Pedigree, education &amp; campus</strong></td>
+        <td><code>P</code>, <code>ED</code>, <code>IK</code>, <code>IB</code>, <code>PG</code></td>
+        <td class="num">91</td>
+        <td>Selective fellowships, builder clusters, campus-specific signals (kept separate from intrinsic output)</td>
+      </tr>
+      <tr>
+        <td><strong>Technical frontier, OSS &amp; kernels</strong></td>
+        <td><code>RS</code>, <code>FT</code>, <code>OS</code>, <code>KN</code></td>
+        <td class="num">58</td>
+        <td>Falsifiable benchmarks, merged PRs into 5k+ star repos, CUDA/GPU kernel optimization</td>
+      </tr>
+      <tr>
+        <td><strong>Self-directed building &amp; velocity</strong></td>
+        <td><code>OJ</code>, <code>HK</code>, <code>VE</code>, <code>UC</code>, <code>DT</code></td>
+        <td class="num">56</td>
+        <td>Outside-the-job builds, curiosity projects, compounding step-changes, distance travelled</td>
+      </tr>
+      <tr>
+        <td><strong>Career, founder history &amp; sales</strong></td>
+        <td><code>CA</code>, <code>CM</code>, <code>FD</code>, <code>ME</code></td>
+        <td class="num">48</td>
+        <td>Early startup roles, personally closed buyers/revenue, exits, customer-facing edge</td>
+      </tr>
+      <tr>
+        <td><strong>Followership, reach &amp; anti-signals</strong></td>
+        <td><code>LD</code>, <code>TR</code>, <code>AU</code>, <code>AN</code></td>
+        <td class="num">52</td>
+        <td>Communities led, selective peers backing/following them, technical writing, red flags</td>
+      </tr>
+      <tr>
+        <td><strong>Total signal bank</strong></td>
+        <td><strong>30 families</strong></td>
+        <td class="num"><strong>365</strong></td>
+        <td><strong>6 hard, 24 conditional, 24 override, 297 preference, 14 info</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Why this architecture resists common screening errors</h3>
+  <ul>
+    <li><strong>Isolated single-question calls with explicit <code>Unknown</code>:</strong> Each prompt asks one question with fixed <code>Yes</code>, <code>No</code>, and <code>Unknown</code> criteria, so answers cannot contaminate adjacent signals and missing public data safely resolves to <code>Unknown</code>.</li>
+    <li><strong>Umbrella gating via <code>ask_if</code>:</strong> Broad umbrella questions such as <code>OJ0</code> (built anything outside work or school?), <code>HK0</code> (self-directed curiosity build?), <code>TR0</code> (selective peers backing or following?), and <code>OS1</code> (merged PR in a 5k+ star repo?) gate expensive deep probes. In the <code>x-scout</code> set (78 total questions: 3 hard, 2 conditional, 15 override, 54 preference, 4 info), <strong>38 questions sit behind <code>ask_if</code> gates</strong> and are skipped automatically when the umbrella is negative or unknown.</li>
+    <li><strong>Composable sets and local editor:</strong> Teams pick from 13 pre-built sets (<code>x-scout</code>, <code>default</code>, <code>proof-of-work</code>, <code>ceo</code>, <code>cto</code>, <code>oss-scout</code>, <code>cuda-kernel</code>, <code>anti-signals</code>, <code>full</code>) or customize sets safely in <code>decision_system/question_ui.py</code>, which enforces prerequisite integrity before saving.</li>
+    <li><strong>Anti-halo and de-prestiging in Stage 5:</strong> Raw signal counts still get tricked by correlated ladders (one app hitting 1k, 10k, and 100k users looks like three wins) and institutional prestige. Stage 5 deduplicates events by <code>achievement_id</code>, requires a written "what is the call with the elite institution removed?" check, and enforces via <code>validate_review.py</code> that one observation cannot solely support more than three numeric dimensions and self-reported claims alone cannot trigger <code>priority_review</code>.</li>
+  </ul>
+
+  <div class="section-block page-start">
+    <h2>5. Anonymized reference run and four field lessons</h2>
+    <p>Measured funnel from pulling Marc Andreessen's (<code>@pmarca</code>) full following graph and filtering for primary-location India AI builders (all individual identities omitted):</p>
+
+    <div class="diagram-box">
+    <svg viewBox="0 0 760 198" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Anonymized Worked Funnel">
+      <text x="14" y="24" font-size="8.6" font-weight="700" fill="#0f172a">Stated public following (@pmarca)</text>
+      <rect x="235" y="11" width="420" height="19" rx="3" fill="#cbd5e1"/>
+      <text x="665" y="24" font-size="8.6" font-weight="700" fill="#0f172a">34,614 (100%)</text>
+
+      <text x="14" y="55" font-size="8.6" font-weight="700" fill="#0f172a">Stage 1: Captured JSONL</text>
+      <rect x="235" y="42" width="417" height="19" rx="3" fill="#0f766e"/>
+      <text x="665" y="55" font-size="8.6" font-weight="700" fill="#0f766e">34,448 (99.5%)</text>
+
+      <text x="14" y="86" font-size="8.6" font-weight="700" fill="#0f172a">Stage 2a: India-located (audited)</text>
+      <rect x="235" y="73" width="94" height="19" rx="3" fill="#0d9488"/>
+      <text x="339" y="86" font-size="8.6" font-weight="700" fill="#0f172a">248 (0.72% of captured)</text>
+
+      <text x="14" y="117" font-size="8.6" font-weight="700" fill="#0f172a">Stage 2b: AI + builder signal</text>
+      <rect x="235" y="104" width="42" height="19" rx="3" fill="#1d4ed8"/>
+      <text x="287" y="117" font-size="8.6" font-weight="700" fill="#0f172a">46 accounts</text>
+
+      <text x="14" y="148" font-size="8.6" font-weight="700" fill="#0f172a">Stage 5: Audited builder pool</text>
+      <rect x="235" y="135" width="28" height="19" rx="3" fill="#ca8a04"/>
+      <text x="273" y="148" font-size="8.6" font-weight="700" fill="#0f172a">28 (24 primary local + 4 split-geo)</text>
+
+      <rect x="14" y="167" width="732" height="23" rx="4" fill="#fffbeb" stroke="#fde68a"/>
+      <text x="24" y="182" font-size="8.1" fill="#92400e"><tspan font-weight="700">Blind spot note:</tspan> ~31% of captured accounts had blank locations (invisible to strict geo gates); the final 9,616 tail accounts yielded almost no new AI builders.</text>
+    </svg>
+    <div class="diagram-caption">Figure 2: Anonymized Stage 1 to Stage 5 funnel on a 34.6k-account VC following list (bars use a compressed display scale below 250).</div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <h4>Field lessons on graph shape and recall</h4>
+      <ul>
+        <li><strong>Tail diminishing returns:</strong> Capturing the last 9,616 older-tail accounts added 103 geo hits and almost no active AI builders. Ship early on 70%+ capture rather than stalling for 100%.</li>
+        <li><strong>Separate domain and role scoring:</strong> Requiring both keywords inside a 160-character bio misses researchers who only state their lab or problem space.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Field lessons on EF arbitrage and blanks</h4>
+      <ul>
+        <li><strong>Inverse follower-count arbitrage:</strong> High-follower nodes are mostly settled executives or educators. A 135-follower engineer shipping four builds in a month is higher-upside EF material.</li>
+        <li><strong>Blank locations (~31%):</strong> Always inspect the blank-location percentage printed by <code>filter_accounts.py</code>; supplement with lab/university terms when needed.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>6. Operator runbook for EF teams</h2>
+  <p><strong>Choosing seed nodes:</strong> Prioritize domain angels, frontier researchers, prolific open-source maintainers, and Series A/B founders following <strong>500 to 35,000 accounts</strong>. Skip mega-celebrity accounts, generic news aggregators, and >100k follow-back accounts.</p>
+
+  <h3>Option A: AI coding agent setup (Claude Code, Codex, Antigravity, pi)</h3>
+  <pre><code>git clone https://github.com/lockedin25/x-node-search.git
+cd x-node-search
+./install.sh          # installs both x_node_search and ef-candidate-review skills
+twitter status        # confirm authenticated: true</code></pre>
+  <p>Then ask your agent: <em>"Use x_node_search on @&lt;seed_handle&gt; to find early-career robotics and ML systems builders primarily based in London, Paris, Berlin, or Zurich, then package top matches and run Stage 5 ef-candidate-review."</em></p>
+
+  <h3>Option B: Complete 5-stage terminal workflow</h3>
+  <pre><code># 0. Dry-run Stages 2-4 offline on synthetic sample data (zero API keys needed)
+python3 scripts/filter_accounts.py \
+  examples/sample-accounts.jsonl examples/india-ai-builders.json /tmp/test_leads.csv
+python3 scripts/prepare_profiles.py \
+  /tmp/test_leads.csv --raw-jsonl examples/sample-accounts.jsonl --out-dir /tmp/test_profiles
+python3 decision_system/screen_leads.py \
+  /tmp/test_profiles/manifest.csv --data-dir /tmp/test_profiles --set x-scout --dry-run
+
+# 1. Stage 1: Resolve target following count, pull resumably, and monitor
+twitter user &lt;seed_handle&gt;
+mkdir -p runs/&lt;seed_handle&gt;
+nohup ./scripts/run_pull.sh &lt;seed_handle&gt; runs/&lt;seed_handle&gt;/following.jsonl \
+  2.5 40 &lt;following_count&gt; &gt; /dev/null 2&gt;&amp;1 &amp;
+./scripts/monitor.sh runs/&lt;seed_handle&gt;/following.jsonl &lt;following_count&gt;
+
+# 2. Stage 2 &amp; 3: Filter local builders and package profiles (opt-in --fetch-tweets / --fetch-github)
+python3 scripts/filter_accounts.py \
+  runs/&lt;seed_handle&gt;/following.jsonl examples/europe-ai-builders.json runs/&lt;seed_handle&gt;/strict.csv \
+  --strict-only
+python3 scripts/prepare_profiles.py \
+  runs/&lt;seed_handle&gt;/strict.csv --raw-jsonl runs/&lt;seed_handle&gt;/following.jsonl \
+  --out-dir runs/&lt;seed_handle&gt;/profiles
+
+# 3. Stage 4 &amp; 5: Screen via OpenRouter Decisions, bucket, and validate Stage 5 ledger
+export OPENROUTER_API_KEY="&lt;your_openrouter_key&gt;"
+python3 decision_system/screen_leads.py \
+  runs/&lt;seed_handle&gt;/profiles/manifest.csv --data-dir runs/&lt;seed_handle&gt;/profiles \
+  --set x-scout --out runs/&lt;seed_handle&gt;/results
+python3 decision_system/bucket_signals.py \
+  runs/&lt;seed_handle&gt;/results --data-dir runs/&lt;seed_handle&gt;/profiles --set x-scout --no-summary
+python3 decision_system/review/scripts/validate_review.py runs/&lt;seed_handle&gt;/review_report.json</code></pre>
+
+  <div class="callout amber">
+    <div class="callout-title">Rate limits, timing, and operational guardrails</div>
+    <ul>
+      <li><strong>Scrape pacing:</strong> ~50 accounts per page at <code>2.5s</code> base delay sustains ~360 pages per 15-minute window (~20 to 30+ minutes for 35k accounts). Use a dedicated secondary X account for scraping to protect personal accounts under X rate limits and Terms of Service.</li>
+      <li><strong>Zero PII in version control:</strong> <code>.gitignore</code> blocks <code>runs/</code>, <code>results/</code>, <code>profiles/</code>, <code>judgments.csv</code>, <code>*.csv</code>, <code>*.jsonl</code> (except synthetic <code>examples/sample-accounts.jsonl</code>), <code>.state</code>, and <code>.env</code>. Never commit raw scrapes or candidate reports.</li>
+      <li><strong>Age-proxy and protected-trait block:</strong> 17 legacy bank IDs (<code>H2</code>, <code>C2</code>, <code>C3</code>, <code>EA1</code> through <code>EA7</code>, <code>P29</code>, <code>P35</code>, <code>PG8</code>, <code>DT3</code>, <code>UC4</code>, <code>IK2</code>, <code>IK3</code>) are hard-locked as <code>archival_only</code> in <code>lookup_signals.py</code> and excluded from <code>x-scout</code>. Never score age, graduation-year age proxies, gender, nationality, caste, religion, or family status. Check active cohort availability against the current cohort brief directly.</li>
+      <li><strong>Human ownership:</strong> Models surface evidence and structure verification checks; EF humans own all admissions, offers, rejections, and outreach.</li>
+    </ul>
+  </div>
+
+  <div class="footer-note">
+    Entrepreneur First Scouting Playbook &bull; Source code &amp; skill installer: https://github.com/lockedin25/x-node-search
+  </div>
+
+</body>
+</html>

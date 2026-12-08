@@ -1,5 +1,8 @@
 runs/
 output/
+results/
+profiles/
+judgments.csv
 *.jsonl
 !examples/sample-accounts.jsonl
 *.jsonl.state

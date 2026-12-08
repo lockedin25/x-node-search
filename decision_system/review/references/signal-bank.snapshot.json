@@ -1,0 +1,2889 @@
+[
+ {
+  "id": "H1",
+  "kind": "hard",
+  "tag": "",
+  "question": "Is the person's current location or current work base outside India?",
+  "definition": "Use the profile location field and the location of the current role. Someone living in India and working remotely for a foreign company counts as India. A study-abroad student with no stated return counts as outside India. No location stated → Unknown."
+ },
+ {
+  "id": "H2",
+  "kind": "hard",
+  "tag": "",
+  "question": "Did the person complete their first undergraduate degree in 2015 or earlier?",
+  "definition": "Use the end year of the earliest bachelor's-level degree (BTech, BE, BSc, BA, BBA, integrated dual degree counts at its end year). If no undergraduate degree is listed, answer Yes only if the first full-time, non-internship role began in 2015 or earlier."
+ },
+ {
+  "id": "H3",
+  "kind": "hard",
+  "tag": "",
+  "question": "Is the person currently a founder, co-founder or CEO of an active company that has raised a priced Series A or later, or at least USD 3M in total external funding?",
+  "definition": "Active means the founder role has no end date. Count announced equity, SAFE or convertible rounds. Exclude grants, prizes and non-dilutive funding."
+ },
+ {
+  "id": "H4",
+  "kind": "hard",
+  "tag": "",
+  "question": "Is the person a founder of a company already funded by Entrepreneur First, a current EF cohort member, or a current EF employee?",
+  "definition": "Look for \"Entrepreneur First\" as an investor, cohort or employer with no end date. Past cohort members who were not funded, and past applicants, are not a Yes."
+ },
+ {
+  "id": "H5",
+  "kind": "hard",
+  "tag": "",
+  "question": "Is the person currently a founder in an active batch of an equity-taking accelerator or founder residency that started on or after 1 August 2026?",
+  "definition": "Includes YC, Antler residency, a16z speedrun, Neo, Pioneer and equivalent equity programmes. Non-equity fellowships and grants (Emergent Ventures, Z Fellows, Thiel, MATS) are not a Yes."
+ },
+ {
+  "id": "C1",
+  "kind": "conditional",
+  "tag": "",
+  "question": "Is the person enrolled in a degree programme (undergraduate, master's or PhD) with an expected completion date after 31 July 2027?",
+  "definition": "Use the stated end date of the current education. Answer No if the profile states they have finished their credits, are on leave or deferral, or intend to drop out."
+ },
+ {
+  "id": "C2",
+  "kind": "conditional",
+  "tag": "",
+  "question": "Is the person currently in secondary school (Class 12 or below, or high school), or does the profile state an age under 18?",
+  "definition": "School completion in 2027 or later, or an explicitly stated age or birth date putting them under 18 on 1 February 2027. Never estimate from photos or tone."
+ },
+ {
+  "id": "C3",
+  "kind": "conditional",
+  "tag": "",
+  "question": "Did the person complete their first undergraduate degree between 2016 and 2018 inclusive?",
+  "definition": "Use the end year of the earliest bachelor's-level degree (BTech, BE, BSc, BA, BBA, integrated dual degree counts at its end year). If no undergraduate degree is listed, use the start year of the first full-time, non-internship role."
+ },
+ {
+  "id": "C4",
+  "kind": "conditional",
+  "tag": "",
+  "question": "Does the person currently hold a C-level, VP, Director or Head-of title at a company with more than 1,000 employees that they did not found?",
+  "definition": "Use the current role title and the stated company size."
+ },
+ {
+  "id": "C5",
+  "kind": "conditional",
+  "tag": "",
+  "question": "Is the person currently a full-time founder of a company older than 24 months that has either raised at least USD 500K or states paying customers or revenue?",
+  "definition": "Company age comes from the founder role's start date."
+ },
+ {
+  "id": "C6",
+  "kind": "conditional",
+  "tag": "",
+  "question": "Has the person spent their entire post-graduation career in non-technical, non-commercial support roles with no building, selling or research output?",
+  "definition": "Examples: only HR, admin, compliance or operations-support roles, and no shipped product, owned revenue or research artifact anywhere on the profile."
+ },
+ {
+  "id": "O1",
+  "kind": "override",
+  "tag": "",
+  "question": "Has the person won a medal at an international science olympiad (IMO, IOI, IPhO, IChO, IBO, IOAA, IOL)?",
+  "definition": "Medal or honourable mention at the international round. National camp only → No."
+ },
+ {
+  "id": "O2",
+  "kind": "override",
+  "tag": "",
+  "question": "Has the person qualified for the ICPC World Finals, or reached a Codeforces max rating of 2100 or higher (Master or above)?",
+  "definition": "Rating or result as shown on the profile, Codeforces or ICPC records."
+ },
+ {
+  "id": "O3",
+  "kind": "override",
+  "tag": "",
+  "question": "Is the person first author of a paper at an A* venue?",
+  "definition": "Venues: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL, KDD, SIGGRAPH, STOC, FOCS, OSDI, SOSP, CHI, RSS, ICRA, CoRL, Nature, Science, Cell, or their main family journals. Workshop papers do not count."
+ },
+ {
+  "id": "O4",
+  "kind": "override",
+  "tag": "",
+  "question": "Has the person worked in a research or core engineering role at a frontier AI lab or top corporate research lab?",
+  "definition": "Google DeepMind, Google Research, OpenAI, Anthropic, Meta FAIR, Microsoft Research, Adobe Research, NVIDIA Research, Apple MLR, Sarvam AI, Mistral, xAI."
+ },
+ {
+  "id": "O5",
+  "kind": "override",
+  "tag": "",
+  "question": "Was the person among the first 20 employees, or held a founding title, at a startup that later raised a Series B or more?",
+  "definition": "Employee number or \"founding\" title at the same employer, with that employer's later round stated or verifiable."
+ },
+ {
+  "id": "O6",
+  "kind": "override",
+  "tag": "",
+  "question": "Has the person previously founded a venture that raised external funding or reached paying customers?",
+  "definition": "Prior or current venture; it may have shut down."
+ },
+ {
+  "id": "O7",
+  "kind": "override",
+  "tag": "",
+  "question": "Was the person a top-3 department rank holder or gold medallist at a Tier 1 institution?",
+  "definition": "Tier 1: IITs, IISc, BITS Pilani (all campuses), IIIT Hyderabad, NIT Trichy, NIT Surathkal, NIT Warangal; IIMs for MBA. \"Department rank 1/2/3\", \"gold medal\", \"President's/Director's gold medal\", or equivalent."
+ },
+ {
+  "id": "O8",
+  "kind": "override",
+  "tag": "",
+  "question": "Has the person worked as an engineer, researcher or trader at Jane Street, Tower Research, Graviton, Citadel, HRT, Jump or Optiver?",
+  "definition": "T1 HFTs per the F'26 Talent Strategy, plus global equivalents."
+ },
+ {
+  "id": "O9",
+  "kind": "override",
+  "tag": "",
+  "question": "Does the person own or lead an open-source project with 1,000 or more GitHub stars?",
+  "definition": "Primary author or maintainer, not a one-off contributor."
+ },
+ {
+  "id": "O10",
+  "kind": "override",
+  "tag": "",
+  "question": "Has the person received a selective fellowship for outliers?",
+  "definition": "Thiel Fellowship, Emergent Ventures, Magnificent, Z Fellows, Rhodes, Schwarzman, Gates Cambridge, KVPY with national rank, Google PhD Fellowship, or MATS scholar."
+ },
+ {
+  "id": "P1",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person study at a Tier 1 Indian institution?",
+  "definition": "IITs, IISc, BITS Pilani (all campuses), IIIT Hyderabad, NIT Trichy, NIT Surathkal, NIT Warangal; IIMs for MBA. Degree attendance must be stated; short courses do not count."
+ },
+ {
+  "id": "P1a",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person study at a core-eight institution (IIT Bombay, Delhi, Madras, Kharagpur, Kanpur, Guwahati, BITS Pilani, IIIT Hyderabad)?",
+  "definition": "The India team's base pool (\"Talent Theses\", Feb 2026)."
+ },
+ {
+  "id": "P2",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person study at a globally top-50 university for their field?",
+  "definition": "E.g. MIT, Stanford, CMU, Berkeley, Harvard, Oxford, Cambridge, ETH, NUS, Tsinghua."
+ },
+ {
+  "id": "P3",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person graduate with a CGPA of 9.0/10 or higher, or in the top 5% of their class?",
+  "definition": "Stated CGPA, rank or distinction."
+ },
+ {
+  "id": "P4",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person achieve a JEE Advanced All-India Rank of 1,000 or better (or an equivalent national entrance top-0.1%)?",
+  "definition": "Stated rank only."
+ },
+ {
+  "id": "P5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person reach a national olympiad camp or top national round (INMO, INOI, INPhO, INChO, IOQM top tier)?",
+  "definition": "Camp or national merit list. International medals are a separate question."
+ },
+ {
+  "id": "P6",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Did the person reach ICPC Asia regionals finals, a Codeforces max rating of 1900 or more, CodeChef 6-star or more, or a Google Code Jam / Kick Start / Hash Code final round?",
+  "definition": "Keep participation, regional qualification, World Finals and medal or rank distinct."
+ },
+ {
+  "id": "P7",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person authored any peer-reviewed paper at a top-tier venue (any author position) or filed a patent?",
+  "definition": "Venues: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL, KDD, SIGGRAPH, STOC, FOCS, OSDI, SOSP, CHI, RSS, ICRA, CoRL, Nature, Science, Cell, or their main family journals. Patent filed or granted."
+ },
+ {
+  "id": "P8",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Did the person complete a PhD or postdoc in a technical field in 2022 or later?",
+  "definition": "PhDs that are more than 4 years old may not be a Tech Edge."
+ },
+ {
+  "id": "P9",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Did the person complete technical research before graduating (undergraduate thesis at a top lab, research internship at a frontier AI or top corporate research lab, or a paper in their 4th year)?",
+  "definition": "Top-tier papers already published in 4th year undergrad."
+ },
+ {
+  "id": "P10",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Does the person have provable hands-on work on frontier technology?",
+  "definition": "A public artifact (paper, repo, product, benchmark result or demo) in AI/ML model training or fine-tuning, inference systems, robotics, autonomy, semiconductors, quantum, biotech/computational biology, space, energy or defence hardware. Job titles alone do not count."
+ },
+ {
+  "id": "P11",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person shipped a product with real users or revenue outside of a job or coursework?",
+  "definition": "A side project, app, tool or SaaS with stated users, downloads, revenue or customers. Proof of work done outside job or coursework scope."
+ },
+ {
+  "id": "P12",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person made merged contributions to a widely used open-source project, or been selected for Google Summer of Code?",
+  "definition": "E.g. PyTorch, vLLM, Hugging Face, LLVM, Linux, Kubernetes, ROS. Stars alone do not establish users."
+ },
+ {
+  "id": "P13",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person worked as a software, ML or hardware engineer on a major product at a top-tier tech company?",
+  "definition": "Google, Microsoft, Meta, Apple, Amazon, NVIDIA, Stripe, Uber, Atlassian, Databricks, Snowflake, Qualcomm."
+ },
+ {
+  "id": "P14",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person worked at a T2 quant or HFT firm (WorldQuant, AlphaGrep, Quantbox, Quadeye, Optiver India, DE Shaw)?",
+  "definition": "T1 HFTs (Jane Street, Tower Research, Graviton, Citadel, HRT, Jump, Optiver) are a separate question."
+ },
+ {
+  "id": "P15",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Did the person lead or hold a technical lead role on a competitive campus engineering team?",
+  "definition": "Formula Student, AUV, Mars Rover, satellite, rocketry, robotics (e.g. Robocon)."
+ },
+ {
+  "id": "P16",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person won (top 3) a national or international hackathon or technical competition?",
+  "definition": "E.g. ETHIndia, Smart India Hackathon finals, Forge, MLH major event, Kaggle gold medal, CTF top finish."
+ },
+ {
+  "id": "P17",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Does the person have a technical background (engineering or science degree, or a demonstrable coding / building history) and a commercial or customer-facing role?",
+  "definition": "The Technical CEO pattern: CEO intrinsics plus technical depth."
+ },
+ {
+  "id": "P18",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person worked at a startup backed by a top-tier VC within their first 4 years of work?",
+  "definition": "Peak XV/Sequoia, Accel, Lightspeed, Elevation, General Catalyst, YC, a16z, Founders Fund, Index, Benchmark, Kleiner, Matrix/Z47, Blume."
+ },
+ {
+  "id": "P19",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Was the person among the first 50 employees, or held a founding title, at a VC-backed startup?",
+  "definition": "Use a stated employee number, a \"founding\" title, or a join date within 12 months of the company's founding."
+ },
+ {
+  "id": "P20",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person worked at a YC company?",
+  "definition": "Requires an explicit YC affiliation for that employer in the evidence. Investing alone is not employment."
+ },
+ {
+  "id": "P21",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person's tenure overlap with a period of explicit hyper-growth at their employer?",
+  "definition": "At least 2x annual growth in revenue, paying customers, active usage or headcount, stated for the period they were there. A famous employer or a funding round alone does not count."
+ },
+ {
+  "id": "P22",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person owned a quantified commercial outcome?",
+  "definition": "E.g. closed revenue, launched a city or market, grew a metric by a stated amount, built a sales pipeline. Title-only does not count."
+ },
+ {
+  "id": "P23",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person worked in a Founder's Office, Chief of Staff or Business Finance role directly under a founder at a VC-backed startup?",
+  "definition": "The role must report directly to a founder."
+ },
+ {
+  "id": "P24",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person spent 2 to 6 years in one industry in a customer-facing or domain-deep role?",
+  "definition": "Sufficient exposure can be more valuable than deep exposure (10+ years)."
+ },
+ {
+  "id": "P25",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person worked at MBB, a top investment bank or a top-tier VC and been promoted ahead of the standard cadence?",
+  "definition": "Top-quintile ex-consultant archetype. A promotion must be stated."
+ },
+ {
+  "id": "P26",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person previously founded or co-founded any venture, including one that shut down?",
+  "definition": "Any dated founder role."
+ },
+ {
+  "id": "P27",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person left a stable, high-paying role (big tech, quant, consulting, banking, a government job) to join an early-stage startup or start a venture?",
+  "definition": "Dated move from an established employer to a company under 50 people or to their own venture."
+ },
+ {
+  "id": "P28",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person progressed faster than peers?",
+  "definition": "E.g. 2 or more promotions within 3 years, a stated \"youngest\" or \"first\" achievement, or a senior scope taken within 3 years of graduating."
+ },
+ {
+  "id": "P29",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person achieve something notable before age 18 or during their first undergraduate year?",
+  "definition": "E.g. a published app, a bug bounty, a grant, a company, an olympiad, a research paper. This is the \"distance traveled\" signal."
+ },
+ {
+  "id": "P30",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did the person hold an elected or selected top leadership position in college?",
+  "definition": "E.g. General Secretary, a council or society head, a fest head, a team captain."
+ },
+ {
+  "id": "P31",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person recruited or led a team of people who joined at real opportunity cost?",
+  "definition": "E.g. hired early employees, built a founding team, led a volunteer org of 10+ people, or ran a community with stated size."
+ },
+ {
+  "id": "P32",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person made a documented unconventional career choice?",
+  "definition": "E.g. dropped out, turned down a stated top offer, changed field sharply, or went solo on research."
+ },
+ {
+  "id": "P33",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person publish original technical or market thinking with an audience?",
+  "definition": "E.g. a blog, newsletter, talks, a podcast, or a popular thread with stated readership or followers."
+ },
+ {
+  "id": "P34",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person built or done independent frontier work with sub-USD 5,000 grants or self-funding?",
+  "definition": "E.g. Manifund, 1517 Medici, Apart, a hackathon prize."
+ },
+ {
+  "id": "P35",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person complete their first undergraduate degree between 2019 and 2025?",
+  "definition": "Use the end year of the earliest bachelor's-level degree."
+ },
+ {
+  "id": "P36",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Is the person a final-year student graduating by 31 July 2027, or has the person stated they would drop out or defer for a startup?",
+  "definition": "Use the stated end date of the current education or an explicit statement."
+ },
+ {
+  "id": "P37",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Is the person based in Bangalore?",
+  "definition": "Use the profile location field and the location of the current role. Bengaluru counts."
+ },
+ {
+  "id": "P38",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person been at their current employer for at least 2 years?",
+  "definition": "Use the start date of the current role. Short tenure is not penalised."
+ },
+ {
+  "id": "P39",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person previously applied to or been a cohort member of EF (Entrepreneur First) but not been funded?",
+  "definition": "Reapplicants and returners are a named high-ROI pool."
+ },
+ {
+  "id": "CV1",
+  "kind": "hard",
+  "tag": "",
+  "question": "Has the person already graduated, meaning they are no longer enrolled in any degree programme (undergraduate, master's or PhD)?",
+  "definition": "Campus-visit filter. Use education end dates and current roles. Currently enrolled in any degree programme -> No. A stated completion date in the past with no current enrolment, or a full-time job after a completed degree with no current enrolment -> Yes. No education dates and no clear current status -> Unknown."
+ },
+ {
+  "id": "OS1",
+  "kind": "info",
+  "question": "Has the person had a pull request merged into a public repository with 5,000 or more GitHub stars?",
+  "definition": "Use the merged pull requests in the GitHub evidence (repository stars are listed). Their own repositories do not count. No merged PRs listed -> No.",
+  "tag": ""
+ },
+ {
+  "id": "OS2",
+  "kind": "override",
+  "question": "Of their merged pull requests into repositories with 5,000+ stars, what is the most significant kind of contribution?",
+  "definition": "Judge from PR titles and the repositories. Core infrastructure means the runtime, compiler, kernel, storage engine, scheduler, networking, core algorithms or performance-critical paths. Feature work means user-facing features or backend logic outside the core. Peripheral means docs, tests, typos, CI config, styling, translations or frontend cosmetics.",
+  "choices": {
+   "Core infrastructure": "At least one merged PR changes the core system: runtime, compiler, kernel, storage, scheduler, networking, core algorithms or performance.",
+   "Feature or backend": "Merged PRs add or change features or backend logic, but none touch the core.",
+   "Peripheral": "Merged PRs are only docs, tests, typos, CI, styling, translations or frontend cosmetics."
+  },
+  "fires_on": [
+   "Core infrastructure"
+  ],
+  "ask_if": {
+   "OS1": [
+    "Yes"
+   ]
+  },
+  "tag": ""
+ },
+ {
+  "id": "ED1",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Did the person study at a selective Indian science or mathematics institute (ISI, CMI, any IISER, NISER, TIFR, or the IISc undergraduate programme)?",
+  "definition": "Degree attendance must be stated. Short courses, workshops and summer schools do not count."
+ },
+ {
+  "id": "ED2",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person study at a highly selective Indian professional school (AIIMS, JIPMER, CMC Vellore, AFMC, a National Law University such as NLSIU, NALSAR or NLU Delhi, NID, or the IIM integrated programme)?",
+  "definition": "Degree attendance must be stated. These schools admit through national exams with very low acceptance rates."
+ },
+ {
+  "id": "ED3",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person study at a strong second-tier Indian engineering institution (IIIT Delhi, IIIT Bangalore, IIIT Allahabad, DTU, NSUT, COEP, VJTI, PEC, Jadavpur University, or an NIT other than Trichy, Surathkal and Warangal)?",
+  "definition": "Degree attendance must be stated. Tier 1 institutions (IITs, IISc, BITS Pilani (all campuses), IIIT Hyderabad, NIT Trichy, NIT Surathkal, NIT Warangal; IIMs for MBA) are a separate question and are not a Yes here."
+ },
+ {
+  "id": "ED4",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person achieve an All-India Rank of 100 or better in JEE Advanced, JEE Main, NEET, BITSAT or KVPY, or a top-100 national rank in an equivalent national entrance exam?",
+  "definition": "Stated rank only. Category ranks and state ranks do not count. A rank between 101 and 1,000 is a separate question."
+ },
+ {
+  "id": "ED5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person received a national science talent scholarship (KVPY Fellowship, NTSE Scholarship, INSPIRE-SHE, JBNSTS, or a national merit scholarship from a national olympiad)?",
+  "definition": "Named award on the profile. KVPY with a national rank is also a Yes. These are breadth-of-talent signals, not outlier fellowships. KVPY ended in 2022 (folded into INSPIRE), so it only appears for people in school before then."
+ },
+ {
+  "id": "ED6",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Was the person ranked first to third, or awarded a gold medal, in their department or university at an institution outside the Tier 1 list?",
+  "definition": "Tier 1 is IITs, IISc, BITS Pilani (all campuses), IIIT Hyderabad, NIT Trichy, NIT Surathkal, NIT Warangal; IIMs for MBA; toppers there are a separate question. Here any accredited university counts: \"university rank 1\", \"department topper\", \"gold medallist\", \"best outgoing student\". This is excellence relative to the person's own peer group."
+ },
+ {
+  "id": "ED7",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person received a named academic award beyond grades (Dean's list, institute proficiency prize, academic excellence award, institute merit scholarship, best outgoing student)?",
+  "definition": "Named award on the profile. A stated CGPA alone is a separate question."
+ },
+ {
+  "id": "ED8",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person win a named prize for a thesis or project (best bachelor's or master's thesis, institute proficiency medal for a project, best project award at a university or conference)?",
+  "definition": "Project and thesis prizes count; exam-only prizes do not. Prizes from early years of study count."
+ },
+ {
+  "id": "ED9",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person complete a degree in less than its standard duration, or start university at least one year earlier than usual?",
+  "definition": "Stated, or evident from dates: for example a 4-year degree finished in 3 years or less, or a master's finished in 1 year when 2 is standard. An integrated degree finished on time is No."
+ },
+ {
+  "id": "ED10",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person complete a dual degree, double major or minor in a second discipline unrelated to their main field (for example engineering plus economics, design or philosophy)?",
+  "definition": "Stated on the education entry. A minor within the same field (CS major, AI minor) is No."
+ },
+ {
+  "id": "ED11",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Did the person complete a competitive international research internship or programme as a student (MITACS Globalink, DAAD-WISE, Charpak, Khorana, SN Bose, IAS-SRFP, Caltech SURF, EPFL or ETH summer research, CERN summer student, or a research internship at a global top-50 university lab)?",
+  "definition": "Dated internship or named programme on the profile. Online or self-paced programmes do not count."
+ },
+ {
+  "id": "ED12",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Was the person admitted to a top global graduate programme and then deferred or declined it to build or work at a startup?",
+  "definition": "For example a PhD or master's at MIT, Stanford, CMU, Berkeley, Harvard, Oxford, Cambridge or ETH, HBS 2+2, Stanford GSB deferred admission or Kellogg Future Leaders. The admission and the deferral or decline must both be stated."
+ },
+ {
+  "id": "ED13",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person graduate at the top of a non-10-point grading scale (US GPA 3.8/4.0 or higher, UK First-class honours, German 1.3 or better, French mention très bien, summa or magna cum laude)?",
+  "definition": "Stated grade or honour. CGPA on a 10-point scale is a separate question."
+ },
+ {
+  "id": "ED14",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person won a science fair or student invention award at national or international level (ISEF or INSEF finalist, IRIS national fair, Google Science Fair, National Children's Science Congress national round, INSPIRE-MANAK national, Dr APJ Abdul Kalam IGNITE, Pradhan Mantri Rashtriya Bal Puraskar, a Gandhian Young Technological Innovation (GYTI) award, an INAE student project award, or a state or national government innovation award)?",
+  "definition": "Named award or finalist status on the profile."
+ },
+ {
+  "id": "ED15",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Was the person a national or state topper in a school-leaving board exam (CBSE, ICSE, ISC or a state board), or awarded a national school-level merit certificate for top 0.1% performance?",
+  "definition": "Stated rank or merit certificate. A high percentage without a rank is No."
+ },
+ {
+  "id": "ED16",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person study at an elite European selective track or grande école (École Polytechnique, ENS, CentraleSupélec, Mines Paris, HEC Paris, ETH Zurich, EPFL, TUM, Imperial, Oxford, Cambridge) or complete a recognised EU-US double degree?",
+  "definition": "Degree attendance must be stated. Exchange semesters do not count."
+ },
+ {
+  "id": "EA1",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person earn revenue from their own product, service or venture before age 18 or before starting their undergraduate degree?",
+  "definition": "Dated earnings: a paid app, game server, website, service, YouTube income or business, with the date before undergraduate enrolment or an explicitly stated age under 18. Pocket money, tutoring for family and prizes do not count."
+ },
+ {
+  "id": "EA2",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person ship a public artifact (app, game, website, open-source repo, robot or hardware project) before age 18 or before starting their undergraduate degree?",
+  "definition": "Dated artifact with a public link, store listing, repo date or award. A school project done for marks does not count."
+ },
+ {
+  "id": "EA3",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person found a company or venture before age 18 or during their first undergraduate year?",
+  "definition": "Dated founder role or registration in that window. A club or school society is a separate question."
+ },
+ {
+  "id": "EA4",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person win a selective grant, fellowship or national award before age 18 (Emergent Ventures, Magnificent Grants, Rise, Thiel, a national science or innovation award, or a government grant)?",
+  "definition": "Date or stated age must place the award before 18."
+ },
+ {
+  "id": "EA5",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Did the person receive a bug bounty, CVE credit or security hall-of-fame listing before age 18 or before starting their undergraduate degree?",
+  "definition": "Dated bounty, CVE ID or hall-of-fame entry in that window."
+ },
+ {
+  "id": "EA6",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person sell, or have acquired, a product, website or company before age 19 or before finishing their second undergraduate year?",
+  "definition": "Stated sale or acquisition in that window, at any price."
+ },
+ {
+  "id": "EA7",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person have dated evidence of programming or building since age 14 or earlier?",
+  "definition": "A stated start age, school-era repos or projects, or an award at 14 or younger. A generic \"passionate since childhood\" line without a dated artifact is No."
+ },
+ {
+  "id": "CP1",
+  "kind": "override",
+  "tag": "S, CTO",
+  "question": "Has the person been a Putnam Fellow or top-100 Putnam finisher, or won a medal at EGMO, RMM, APMO (gold) or an equivalent international mathematics or informatics competition outside the IMO/IOI family?",
+  "definition": "Named result on the profile or in official results. Participation alone is No."
+ },
+ {
+  "id": "CP2",
+  "kind": "override",
+  "tag": "S, CTO",
+  "question": "Has the person reached a Codeforces max rating of 2400 or higher (International Grandmaster or above), CodeChef 7-star, AtCoder 2400 or higher, or won a medal at the ICPC World Finals?",
+  "definition": "Rating or result as shown on the profile, platform or ICPC records.",
+  "ask_if": {
+   "O2": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "CP3",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person reached a strong rating on a competitive programming platform other than Codeforces and CodeChef (AtCoder 2000 or higher, TopCoder 2200 or higher, LeetCode Guardian badge, or Meta Hacker Cup Round 3 or finals)?",
+  "definition": "Rating as shown on the profile or platform."
+ },
+ {
+  "id": "CP4",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person set or tested problems for a competitive programming contest or olympiad (Codeforces, CodeChef, AtCoder, an ICPC regional, or a national olympiad)?",
+  "definition": "Credited problem setter, tester or coordinator."
+ },
+ {
+  "id": "CP5",
+  "kind": "override",
+  "tag": "S, CTO",
+  "question": "Is the person a Kaggle Grandmaster in any category?",
+  "definition": "Kaggle tier as shown on the profile or Kaggle page.",
+  "ask_if": {
+   "CP6": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "CP6",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Is the person a Kaggle Master or above, or has the person won at least one Kaggle gold medal in a competition?",
+  "definition": "Kaggle tier or medal on the profile or Kaggle page. Notebook or discussion medals alone do not count."
+ },
+ {
+  "id": "CP7",
+  "kind": "override",
+  "tag": "S, CTO",
+  "question": "Has the person played in the DEF CON CTF finals, been on a team ranked top-10 in a CTFtime yearly ranking, or finished top-3 at PlaidCTF, Google CTF or HITCON CTF?",
+  "definition": "Named team and result. Casual CTF participation is a separate, weaker signal."
+ },
+ {
+  "id": "CP8",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person earned meaningful security research recognition: bug bounty earnings of USD 10,000 or more, a Google, Microsoft, Apple or Meta security hall of fame, a top HackerOne or Bugcrowd leaderboard place, an Immunefi payout, a top-50 Code4rena or Sherlock finish, or 3 or more credited CVEs?",
+  "definition": "Stated amount, hall-of-fame listing, leaderboard rank or CVE IDs."
+ },
+ {
+  "id": "CP9",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person hold a FIDE chess title (CM, FM, IM, GM, or women's equivalents) or a FIDE rating of 2000 or higher, or have they placed at a national chess championship or held a national ranking in Go, bridge or another mind sport?",
+  "definition": "Title or rating on the profile or FIDE page."
+ },
+ {
+  "id": "CP10",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person competed in a sport at national level or above (national championship, national team, international university games, Olympic or world championship), or completed an elite endurance event (Ironman, ultramarathon of 100 km or more, an 8,000 m peak)?",
+  "definition": "Named event and level. Inter-college or club participation is No."
+ },
+ {
+  "id": "CP11",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person ranked in the top 0.1% of a competitive esports or game ladder, reached a national esports final, or played on a professional esports team?",
+  "definition": "Named ladder rank, event or team."
+ },
+ {
+  "id": "CP12",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person won or reached the final of a national or international debate, quiz or Model UN competition (for example breaking at WUDC or Asian BP, Tata Crucible national final, a national quiz championship, best delegate at an international MUN)?",
+  "definition": "Named competition and result."
+ },
+ {
+  "id": "CP13",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person achieved a top result in a trading, quant or markets competition (IMC Prosperity top 1% globally or top 3 in country, a Jane Street, Optiver, Citadel or WorldQuant competition final, WorldQuant BRAIN IQC finals)?",
+  "definition": "Named competition and placement."
+ },
+ {
+  "id": "CP14",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person ranked highly on a public forecasting platform (Metaculus or Manifold top leaderboard, Good Judgment Open top ranks, or a named superforecaster)?",
+  "definition": "Leaderboard rank or title."
+ },
+ {
+  "id": "CP15",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person been a national finalist (top 10) in a named Indian or global corporate or institutional challenge (Inter IIT Tech Meet medal, Flipkart GRiD, Amazon ML Challenge, Google Girl Hackathon, Microsoft Imagine Cup, Google Solution Challenge, Smart India Hackathon grand finale, ETHGlobal finalist)?",
+  "definition": "Named challenge and stage. A top-3 win is also a Yes here."
+ },
+ {
+  "id": "CP16",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person built at 3 or more hackathons, each with a linked project or repo, whether or not they won?",
+  "definition": "Devpost, Devfolio, ETHGlobal or MLH project pages, or dated repos tied to named hackathons."
+ },
+ {
+  "id": "CP17",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Was the person a member of a campus engineering team that placed top-5 overall or won an event at an international competition (Formula Student or FS Driverless, ABU Robocon, AUVSI RoboSub, IGVC or SUAS, University Rover Challenge, Spaceport America Cup, CanSat, Hyperloop pod competition)?",
+  "definition": "Team result plus the person's membership in that season. Holding a lead role is a separate question."
+ },
+ {
+  "id": "CP18",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person reached first to third place on a public technical benchmark or leaderboard (Papers with Code state of the art, ARC Prize, a Hugging Face leaderboard, an MLPerf submission, a challenge track at a top AI conference)?",
+  "definition": "Named leaderboard and placement, with a link or date. Internal company leaderboards do not count."
+ },
+ {
+  "id": "CP19",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person won a medal or special prize at iGEM or BIOMOD?",
+  "definition": "Named award and year."
+ },
+ {
+  "id": "CP20",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person won a business plan or venture competition at national or international level (Hult Prize regional or final, a national IIT or IIM E-Summit pitch competition, Nasscom or National Startup Award, Wharton India Startup Challenge, TiE Young Entrepreneurs, or a deal on Shark Tank India)?",
+  "definition": "Named competition and placement (top 3)."
+ },
+ {
+  "id": "RS1",
+  "kind": "override",
+  "tag": "S, CTO",
+  "question": "Has the person received a best paper, outstanding paper or test-of-time award at an A* venue?",
+  "definition": "Venues: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL, KDD, SIGGRAPH, STOC, FOCS, OSDI, SOSP, CHI, RSS, ICRA, CoRL, ISCA, MICRO, ASPLOS, PLDI, POPL, NSDI, SIGCOMM, USENIX Security, IEEE S&P, CCS, CRYPTO, EUROCRYPT, VLDB, SIGMOD, MLSys, Nature, Science, Cell, or their main family journals. Workshop awards do not count."
+ },
+ {
+  "id": "RS2",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person had a paper accepted as an oral or spotlight in the main track of an A* venue?",
+  "definition": "Venues: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL, KDD, SIGGRAPH, STOC, FOCS, OSDI, SOSP, CHI, RSS, ICRA, CoRL, ISCA, MICRO, ASPLOS, PLDI, POPL, NSDI, SIGCOMM, USENIX Security, IEEE S&P, CCS, CRYPTO, EUROCRYPT, VLDB, SIGMOD, MLSys, Nature, Science, Cell, or their main family journals. Any author position."
+ },
+ {
+  "id": "RS3",
+  "kind": "override",
+  "tag": "S, CTO",
+  "question": "Is the person the sole author of a main-track paper at an A* venue?",
+  "definition": "Venues: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL, KDD, SIGGRAPH, STOC, FOCS, OSDI, SOSP, CHI, RSS, ICRA, CoRL, ISCA, MICRO, ASPLOS, PLDI, POPL, NSDI, SIGCOMM, USENIX Security, IEEE S&P, CCS, CRYPTO, EUROCRYPT, VLDB, SIGMOD, MLSys, Nature, Science, Cell, or their main family journals. Workshop papers do not count."
+ },
+ {
+  "id": "RS4",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person authored 3 or more papers at A* venues (any author position)?",
+  "definition": "Venues: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL, KDD, SIGGRAPH, STOC, FOCS, OSDI, SOSP, CHI, RSS, ICRA, CoRL, ISCA, MICRO, ASPLOS, PLDI, POPL, NSDI, SIGCOMM, USENIX Security, IEEE S&P, CCS, CRYPTO, EUROCRYPT, VLDB, SIGMOD, MLSys, Nature, Science, Cell, or their main family journals. Workshop papers do not count."
+ },
+ {
+  "id": "RS5",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Does the person have a research citation record of 500 or more total citations, an h-index of 8 or more, or a single paper with 200 or more citations?",
+  "definition": "Google Scholar, Semantic Scholar or OpenAlex figures as shown in the evidence."
+ },
+ {
+  "id": "RS6",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Is the person first author of a technical arXiv preprint or peer-reviewed paper with released code or data?",
+  "definition": "Any venue. The code or data link must be stated or visible."
+ },
+ {
+  "id": "RS7",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Is the person first author of an A* paper written while at a non-Tier-1 institution or a non-research employer?",
+  "definition": "Venues: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL, KDD, SIGGRAPH, STOC, FOCS, OSDI, SOSP, CHI, RSS, ICRA, CoRL, ISCA, MICRO, ASPLOS, PLDI, POPL, NSDI, SIGCOMM, USENIX Security, IEEE S&P, CCS, CRYPTO, EUROCRYPT, VLDB, SIGMOD, MLSys, Nature, Science, Cell, or their main family journals. Tier 1 is IITs, IISc, BITS Pilani (all campuses), IIIT Hyderabad, NIT Trichy, NIT Surathkal, NIT Warangal; IIMs for MBA, plus global top-50 universities and frontier or corporate research labs. This is the \"wrong place\" signal: top output from an unglamorous base."
+ },
+ {
+  "id": "RS8",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Did the person have a paper accepted at an A* venue while still an undergraduate?",
+  "definition": "Venues: NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, ACL, EMNLP, NAACL, KDD, SIGGRAPH, STOC, FOCS, OSDI, SOSP, CHI, RSS, ICRA, CoRL, ISCA, MICRO, ASPLOS, PLDI, POPL, NSDI, SIGCOMM, USENIX Security, IEEE S&P, CCS, CRYPTO, EUROCRYPT, VLDB, SIGMOD, MLSys, Nature, Science, Cell, or their main family journals. Acceptance date must fall before the bachelor's end date."
+ },
+ {
+  "id": "RS9",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person published at a strong A-level venue (AAAI, IJCAI, WACV, BMVC, Interspeech, ICASSP, MICCAI, COLING, EACL, AISTATS, UAI, IROS, HPCA, EuroSys, CIKM, WSDM, WWW) or a workshop at an A* venue?",
+  "definition": "Any author position."
+ },
+ {
+  "id": "RS10",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Did the person co-author research with, or do a thesis supervised by, a faculty member at a global top-50 university or a researcher at a frontier or top corporate research lab?",
+  "definition": "Named supervisor or co-author affiliation in the evidence."
+ },
+ {
+  "id": "RS11",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Does the person have research output in a frontier modality other than text LLMs (3D or vision, robotics, speech or audio, molecular or biological modelling, materials, applied cryptography, formal methods, compilers or HPC)?",
+  "definition": "A paper, preprint, repo or benchmark result in that area."
+ },
+ {
+  "id": "RS12",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Is the person currently in a PhD, postdoc or visiting-research position that ends within 12 months of the evaluation date?",
+  "definition": "Use stated end dates. An open-ended or unstated end date is Unknown."
+ },
+ {
+  "id": "RS13",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person held a selective pre-doctoral research fellowship or residency at a frontier or top corporate lab (Anthropic Fellows, Google Research or DeepMind pre-doc, Microsoft Research India Research Fellow, OpenAI Residency, Meta AI Residency, Adobe MDSR)?",
+  "definition": "Named programme and dates."
+ },
+ {
+  "id": "RS14",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person worked or interned at a national research, space or defence lab (ISRO, DRDO, BARC, TIFR, NCBS, a CSIR lab, PRL, RRI, NASA or JPL, ESA, CERN, a US national lab)?",
+  "definition": "Named lab and role."
+ },
+ {
+  "id": "RS15",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person filed a patent as an individual, as a student, or through their own small company (not assigned to a large employer)?",
+  "definition": "Patent number, filing or grant, with the person as inventor and the assignee not a company of more than 1,000 employees."
+ },
+ {
+  "id": "OS3",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Does the person own or lead an open-source project with 100 or more GitHub stars?",
+  "definition": "Primary author or maintainer of the repository, not a fork and not a one-off contributor. 1,000+ stars is a separate question."
+ },
+ {
+  "id": "OS4",
+  "kind": "override",
+  "tag": "S, CTO",
+  "question": "Does the person own or lead an open-source project with 10,000 or more GitHub stars?",
+  "definition": "Primary author or maintainer, not a fork.",
+  "ask_if": {
+   "O9": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OS5",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Does the person maintain a published package, model or extension with 10,000 or more monthly downloads or installs (PyPI, npm, crates.io, Hugging Face Hub, VS Code, JetBrains or Chrome store), or a Docker image with 1 million or more pulls?",
+  "definition": "Download or install count stated or visible. Packages owned by an employer's organisation count only if the person is the stated primary author. This measures usage, not stars."
+ },
+ {
+  "id": "OS6",
+  "kind": "override",
+  "tag": "S, CTO",
+  "question": "Does the person maintain a published package, model or extension with 100,000 or more monthly downloads, or 1 million or more total installs?",
+  "definition": "Download or install count stated or visible; same ownership rule as the 10,000 question.",
+  "ask_if": {
+   "OS5": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OS7",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person been selected 2 or more times across Google Summer of Code, LFX Mentorship, Outreachy or the MLH Fellowship, or served as a GSoC mentor or org admin?",
+  "definition": "Count named selections with years."
+ },
+ {
+  "id": "OS8",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person been selected for LFX Mentorship, Outreachy or the MLH Fellowship?",
+  "definition": "Named programme and year. Google Summer of Code alone is a separate question."
+ },
+ {
+  "id": "OS9",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Does the person have maintainer or committer status on a widely used open-source project (5,000 or more stars)?",
+  "definition": "Listed in MAINTAINERS or CODEOWNERS, stated as maintainer or committer, or holds a core-team role. Merged PRs alone are a separate question."
+ },
+ {
+  "id": "OS10",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person published Hugging Face models, datasets or Spaces with 1,000 or more downloads or 100 or more likes?",
+  "definition": "Counts visible on the Hugging Face evidence."
+ },
+ {
+  "id": "OS11",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person have 500 or more GitHub followers, or at least one GitHub Sponsor?",
+  "definition": "Follower or sponsor count in the GitHub evidence."
+ },
+ {
+  "id": "OS12",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Does one of the person's own repositories have 10 or more issues or pull requests opened by other people?",
+  "definition": "Shows real outside users, not just stars. Count issues and PRs by accounts other than the owner."
+ },
+ {
+  "id": "OJ0",
+  "kind": "info",
+  "tag": "",
+  "question": "Is there evidence that the person has built, created, run or published anything on their own initiative outside the scope of a job or coursework?",
+  "definition": "Counts: side projects, apps, open-source work, independent research, writing, communities, events, competitions entered, ventures, freelance work. Does not count: employer projects, coursework, certificates or MOOCs alone. This gates the more specific questions in this family."
+ },
+ {
+  "id": "OJ1",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person publicly shipped a self-initiated project outside a job or coursework (live URL, app store listing, package registry entry, or released repo with a README or demo)?",
+  "definition": "Users are not required. Proof of work done outside job or coursework scope. Tutorial clones and forks do not count.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ2",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has a self-initiated project of the person, outside a job, reached 1,000 or more users, downloads, installs or players?",
+  "definition": "Stated or visible counts. Discord bot servers, Steam or itch.io players and extension users all count.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ3",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has a self-initiated project of the person, outside a job, reached 10,000 or more users, downloads, installs or players with no stated paid acquisition?",
+  "definition": "Stated or visible counts.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ],
+   "OJ2": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ4",
+  "kind": "override",
+  "tag": "S",
+  "question": "Has a self-initiated project of the person, outside a job, reached 100,000 or more users, downloads or installs, or 1 million or more organic views?",
+  "definition": "Stated or visible counts.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ],
+   "OJ3": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ5",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has a self-initiated project of the person, outside a job, earned revenue (paying customers, sales, MRR or ad income)?",
+  "definition": "Any stated amount or paying-customer count.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ6",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has a self-initiated project of the person earned USD 10,000 or more in total, or USD 1,000 or more in monthly recurring revenue?",
+  "definition": "Stated amount (convert INR at about 85 per USD).",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ],
+   "OJ5": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ7",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person sold, or had acquired, a side project, website, app or small business at any price?",
+  "definition": "Stated sale or acquisition.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ8",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person earned freelance or contract income outside a full-time job (USD 10,000 or more stated, 5 or more paying clients, or a top-rated freelancer badge)?",
+  "definition": "Stated amount, client count or platform badge (Upwork Top Rated, Toptal, Mercor, Fiverr Pro).",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ9",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person ship a self-initiated project while holding a full-time job (dates of the project overlap a full-time role)?",
+  "definition": "Compare project dates with employment dates. This isolates doing things outside the day job.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ10",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person shipped 3 or more distinct self-initiated projects spread over at least 2 years?",
+  "definition": "Count separate public projects with dates.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ11",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did a self-initiated project of the person get launch-surface traction (Product Hunt top 5 of the day, Hacker News front page or Show HN with 100+ points, GitHub trending, or an App Store or Play Store top-100 category chart)?",
+  "definition": "Named badge, ranking or post.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ12",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person build a system used by their campus or community (for example a course registration tool, mess or hostel app, college ERP, club platform) with 500 or more stated users?",
+  "definition": "Stated users and the person as builder.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "OJ13",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person built and sold physical products as a side venture (drones, keyboards, 3D-printed parts, electronics kits, restored or resold goods)?",
+  "definition": "Stated sales or units.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK0",
+  "kind": "info",
+  "tag": "",
+  "question": "Is there evidence of a self-directed project or pursuit the person did out of curiosity, with no obvious career, academic or commercial payoff?",
+  "definition": "Examples: building a compiler or emulator for fun, formalising mathematics, puzzle streaks, hardware tinkering, reverse engineering, generative art, a long-running niche obsession. Job work, coursework and products built to sell do not count. This gates the more specific questions in this family."
+ },
+ {
+  "id": "HK1",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person built a complex system from scratch (compiler or interpreter, OS kernel or bootloader, database or storage engine, emulator, game engine, ray tracer, autograd or deep-learning framework, CPU on an FPGA, inference engine, or custom CUDA or Triton kernels)?",
+  "definition": "Original work, not a fork or tutorial port. A README crediting a tutorial step by step is No.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK2",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person contributed to formal mathematics or verification (Lean or mathlib, Coq, Isabelle, Agda, TLA+) or formalised a result for fun?",
+  "definition": "Commits, repos or posts.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK3",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person have a sustained puzzle or challenge record (Jane Street monthly puzzle solver lists 6 or more times, IBM Ponder This, Project Euler 200 or more problems, Advent of Code global top 100 or all stars in 2 or more years, Cryptopals or OverTheWire completed)?",
+  "definition": "Named lists, profile badges or repos.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK4",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person built projects in niche languages or forms chosen for interest rather than employability (Lisp, Haskell, OCaml, Zig, APL, Forth, Prolog, assembly, demoscene, code golf)?",
+  "definition": "Repos or posts in those languages beyond a hello-world.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK5",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person documented hardware tinkering projects (robots, drones, rockets, custom keyboards, 3D printers, ham radio, home lab, electronics builds)?",
+  "definition": "Repos, write-ups, videos or photos with technical detail.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK6",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person done reverse engineering or hacking for fun (game mods, cheat engines, emulators, jailbreaks, firmware or protocol reverse engineering)?",
+  "definition": "Repos or write-ups. Malicious tooling does not count.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK7",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person pursued one niche topic for 2 or more years across projects, posts or research (same theme in dated artifacts at least 2 years apart)?",
+  "definition": "For example 3 years of posts on one systems topic, or repeated projects on one problem. This is the obsession signal.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK8",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person made creative-technical work (generative art, music software or DSP, shaders, procedural worlds, interactive fiction, data visualisations) as a personal project?",
+  "definition": "Public artifact or portfolio.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK9",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person run and documented personal experiments (quantified self, DIY biology, amateur astronomy with data, home science experiments)?",
+  "definition": "Write-up or data with method.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK10",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person re-implemented a research paper or model from scratch and published it (for example a nanoGPT-style build, a reproduction of a paper's results, a reproduction report)?",
+  "definition": "Repo or post naming the paper. Running someone else's code is No.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "FT1",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person published a frontier-tech artifact with a measured, falsifiable result (benchmark score, latency, cost, accuracy, exploit rate or ablation) in a repo, paper or post?",
+  "definition": "The number and how it was measured must be stated. Claims without a method are No."
+ },
+ {
+  "id": "FT2",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person pretrained, fine-tuned or RL-post-trained a model themselves and released weights, a training report or a reproducible training repo?",
+  "definition": "Calling a hosted API or prompt engineering alone is No."
+ },
+ {
+  "id": "FT3",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person achieved a notable frontier-tech result under a stated tight compute or budget constraint (single GPU, consumer device, or under USD 1,000 of compute)?",
+  "definition": "The constraint and the result must both be stated."
+ },
+ {
+  "id": "FT4",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person built AI models, datasets, benchmarks or speech systems for Indian or other low-resource languages?",
+  "definition": "Public artifact or paper."
+ },
+ {
+  "id": "FT5",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person contributed to hardware that taped out or flew (a chip tape-out, or a subsystem flown on a satellite, rocket, high-altitude balloon or UAV in a real mission)?",
+  "definition": "Named project and the person's role."
+ },
+ {
+  "id": "FT6",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person built a physical deep-tech prototype with test data (robot, drone, embedded device, battery or energy hardware, medical device, lab instrument)?",
+  "definition": "Write-up, paper, video or repo showing the prototype and measured results."
+ },
+ {
+  "id": "FT7",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person produced computational biology or biotech work (protein design, genomics pipeline, drug discovery model, wet-lab plus computational project, published dataset)?",
+  "definition": "Public artifact or paper."
+ },
+ {
+  "id": "FT8",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person produced quantum computing work (Qiskit, Cirq or PennyLane contributions, a published quantum algorithm, a top finish in an IBM Quantum or similar challenge)?",
+  "definition": "Public artifact, paper or named result."
+ },
+ {
+  "id": "FT9",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person produced AI safety, alignment or interpretability research (paper, experiments posted on the Alignment Forum or LessWrong, MATS or SPAR project output)?",
+  "definition": "Public artifact with experiments, not opinion only."
+ },
+ {
+  "id": "FT10",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person presented security research at a recognised venue (DEF CON, Black Hat, Nullcon, c0c0n, OffensiveCon, HITB) or published original vulnerability research?",
+  "definition": "Named talk or write-up."
+ },
+ {
+  "id": "FT11",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person built core blockchain or cryptography infrastructure (protocol client contributions, audited smart contracts holding real value, zero-knowledge circuits, a cryptography library)?",
+  "definition": "Public repo, audit report or protocol credit. Token launches alone do not count."
+ },
+ {
+  "id": "CA1",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Was the person among the first 10 employees, or held a founding title, at a venture-backed startup?",
+  "definition": "Stated employee number, \"founding\" title, or a join date within 6 months of the company's founding. First 50 is a separate, weaker question."
+ },
+ {
+  "id": "CA2",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Was the person among the first 50 employees at an Indian deep-tech or frontier startup (for example Sarvam, Krutrim, Pixxel, Skyroot, Agnikul, GalaxEye, Digantara, Dhruva Space, Bellatrix, QpiAI, Ather, Log9, Exponent Energy, Ultraviolette, CynLr, Mati Carbon, SatSure, Qure.ai, Niramai, Tvasta, Neysa)?",
+  "definition": "Stated employee number, founding title, or a join date within 2 years of founding."
+ },
+ {
+  "id": "CA3",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person worked at a named high-growth Indian AI startup (Emergent, Equal AI, Reo.Dev, Superleap, Kapture CX, Gnani AI, GreyLabs AI, Bolna, Ringg, Navana.ai, Smallest.ai, Sarvam, Rezolv, Arrowhead, NudgeBee, Runable, GetCrux, Metaforms, SwitchOn)?",
+  "definition": "Employment stated on the profile. Advisory roles do not count."
+ },
+ {
+  "id": "CA4",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person worked at a leading Indian consumer or fintech scale-up during its growth phase (Flipkart, Razorpay, CRED, Zepto, Swiggy, Zomato, Meesho, PhonePe, Slice, Groww, Zerodha, Postman, BrowserStack, Freshworks, Dream11, Rapido, InMobi)?",
+  "definition": "Employment stated on the profile."
+ },
+ {
+  "id": "CA5",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person worked as an engineer at an elite global engineering company not on the big-tech list (Palantir including forward-deployed roles, Bloomberg, Shopify, Cloudflare, Figma, Notion, Vercel, Ramp, Scale AI, Rippling, Coinbase, Tesla, SpaceX, Anduril, or a Formula 1 team)?",
+  "definition": "Engineering, research or forward-deployed role stated on the profile."
+ },
+ {
+  "id": "CA6",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person worked at a top AI-native startup (Anysphere/Cursor, Perplexity, Cognition, Harvey, Glean, ElevenLabs, Hugging Face, Runway, Together AI, Fireworks AI, Modal, Replit, Lovable, Character.AI, Pika)?",
+  "definition": "Employment stated on the profile. Frontier labs (OpenAI, Anthropic, DeepMind) are a separate question."
+ },
+ {
+  "id": "CA7",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Was the person the sole owner of a function at a company (\"sole PM\", \"only engineer\", \"first growth hire\", \"first ML engineer\", \"first designer\", \"first sales hire\")?",
+  "definition": "Stated in the role title or description."
+ },
+ {
+  "id": "CA8",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Did the person build a new product line, market or business unit from zero inside a company, with a stated outcome metric?",
+  "definition": "For example launched a new country, product or vertical and grew it to a stated revenue, users or GMV. \"Worked on\" without ownership is No."
+ },
+ {
+  "id": "CA9",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Is a specific outcome credited to the person by someone else (a founder, manager, company blog, press article or public recommendation)?",
+  "definition": "Third-party attribution of a metric or result to this person. Self-claims on their own profile are not enough."
+ },
+ {
+  "id": "CA10",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person build an internal tool or system adopted beyond their own team at an employer (100 or more internal users, or several teams or regions)?",
+  "definition": "Stated adoption scope."
+ },
+ {
+  "id": "CA11",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Did the person work 1 to 2.5 years at a quant or HFT firm and then leave for an early-stage startup or their own venture?",
+  "definition": "Dated quant role of 12 to 30 months followed by a company under 50 people or a founder role."
+ },
+ {
+  "id": "CA12",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person worked or interned in the United States for 6 months or more in total, or been based in the San Francisco Bay Area?",
+  "definition": "Stated location of roles or internships."
+ },
+ {
+  "id": "CA13",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person worked in a technical customer-facing role (forward-deployed engineer, solutions engineer or architect, sales engineer, technical account executive, developer advocate)?",
+  "definition": "Role title stated. This is the technical-and-commercial bridge; a founding-engineer title alone is No."
+ },
+ {
+  "id": "CA14",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person interned at a T1 HFT (Jane Street, Tower Research, Graviton, Citadel, HRT, Jump, Optiver, DE Shaw) or a frontier AI lab, or received a pre-placement offer from one?",
+  "definition": "Dated internship or stated offer."
+ },
+ {
+  "id": "CA15",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person been a product manager or growth owner for a product with 10 million or more users, with a stated metric they moved?",
+  "definition": "Product scale and the person's metric must both be stated."
+ },
+ {
+  "id": "CA16",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Does the person have an engineering or science degree and experience at a management consulting firm (McKinsey, BCG, Bain, Kearney, Oliver Wyman, Strategy&)?",
+  "definition": "Both must be stated. A promotion is not required here."
+ },
+ {
+  "id": "CA17",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person worked at an Indian sovereign or Indic AI organisation (Krutrim, Soket AI, AI4Bharat, Bhashini, IndiaAI Mission, Wadhwani AI, Sarvam, or an Indic speech or language lab)?",
+  "definition": "Employment or research role stated."
+ },
+ {
+  "id": "CM1",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person personally closed paying customers or sales (as a founder, seller or owner), with the deal size, revenue or customer count stated?",
+  "definition": "The person must be the one who sold. Advisory work and \"supported sales\" do not count."
+ },
+ {
+  "id": "CM2",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person founded or run an agency or services business (dev shop, content, design, marketing or ML services) with USD 50,000 or more revenue, named clients, or 5 or more staff?",
+  "definition": "Stated revenue, clients or headcount."
+ },
+ {
+  "id": "CM3",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person built or run an offline or real-economy business (retail, food, logistics fleet, coaching institute, manufacturing, trading, hospitality) with stated revenue or scale?",
+  "definition": "Stated revenue, outlets, vehicles, staff or customers, with the person in an owner or operator role."
+ },
+ {
+  "id": "CM4",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person held full profit-and-loss ownership of a business, unit, city launch or event (budget of USD 10,000 or more)?",
+  "definition": "Stated P&L, budget or city ownership."
+ },
+ {
+  "id": "CM5",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person carried a sales quota and been a top performer (President's Club, top seller rank, quota attainment over 120%)?",
+  "definition": "Stated recognition or attainment."
+ },
+ {
+  "id": "CM6",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person raised sponsorship or funding for a student, community or non-profit initiative (fest sponsorship of INR 5 lakh or more, event sponsors, crowdfunding of USD 10,000 or more, or donated parts, credits or equipment from a company)?",
+  "definition": "Stated amount or named sponsors, with the person as the one who raised it."
+ },
+ {
+  "id": "CM7",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person personally signed a named enterprise or institutional customer or partner (a hospital, government body, Fortune 500 or large Indian corporate, or a major research lab)?",
+  "definition": "Named counterparty and the person's role in signing."
+ },
+ {
+  "id": "CM8",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did the person build a growth channel that produced stated results (1 million or more organic views, 10,000 or more signups, or a stated multiple in growth)?",
+  "definition": "Stated numbers attributed to a channel the person built."
+ },
+ {
+  "id": "CM9",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did a product, initiative or programme the person led reach 1 million or more users or beneficiaries?",
+  "definition": "Stated reach and the person as lead."
+ },
+ {
+  "id": "CM10",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person both built a technical artifact themselves and personally owned a commercial outcome (closed customers, revenue or a growth metric)?",
+  "definition": "Both parts must be evidenced. A founding-engineer or engineering title alone does not satisfy the commercial part. This is a stricter version of the technical-CEO question."
+ },
+ {
+  "id": "FD1",
+  "kind": "override",
+  "tag": "S, CEO",
+  "question": "Has the person founded a company that was acquired by a named acquirer or exited at a stated value?",
+  "definition": "Founder or co-founder role plus a named acquisition or exit. Acqui-hires count if stated."
+ },
+ {
+  "id": "FD2",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did the person found a venture while enrolled as a student (founder role dates overlap their degree)?",
+  "definition": "Compare founder-role dates with education dates."
+ },
+ {
+  "id": "FD3",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Was the person a founder in an equity accelerator batch that has ended (YC, Antler funded team, a16z speedrun, Neo, Pioneer, Techstars, Surge)?",
+  "definition": "Founder role plus named programme and batch. Being a current batch member is a separate question."
+ },
+ {
+  "id": "FD4",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Did the person shut down, pivot or leave a startup they founded within the last 18 months, after at least 12 months as founder?",
+  "definition": "Dated founder role of 12 months or more ending within 18 months of the evaluation date."
+ },
+ {
+  "id": "FD5",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person written a candid public post-mortem of their own failed venture or product, including a product they shut down for a stated reason?",
+  "definition": "Post, thread or talk with specific reasons."
+ },
+ {
+  "id": "FD6",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Was a venture the person founded incubated at a recognised incubator (SINE IIT Bombay, FITT IIT Delhi, IIT Madras Incubation Cell, SIIC IIT Kanpur, NSRCEL IIM Bangalore, CIIE IIM Ahmedabad, T-Hub, KIIT-TBI)?",
+  "definition": "Named incubator."
+ },
+ {
+  "id": "FD7",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did a venture the person founded grow to 10 or more employees?",
+  "definition": "Stated team size."
+ },
+ {
+  "id": "FD8",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Did a venture the person founded reach USD 100,000 or more in annual revenue without large institutional funding?",
+  "definition": "Stated ARR or annual revenue, bootstrapped or angel-funded.",
+  "ask_if": {
+   "O6": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "LD1",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Was the person elected by a student-body vote to an institute-level position (General Secretary, President or Vice President of a student council or gymkhana, institute-level secretary)?",
+  "definition": "Elected, not appointed, and institute-level, not a club."
+ },
+ {
+  "id": "LD2",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Was the person appointed or selected as head of a club, society, fest, E-Cell or technical team?",
+  "definition": "Head, coordinator, convener, captain or overall lead title."
+ },
+ {
+  "id": "LD3",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Did the person found a club, society, team or community (as its founder, not an office-holder) that grew or outlasted them?",
+  "definition": "Founder title plus a stated size, growth or continued existence."
+ },
+ {
+  "id": "LD4",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person built or run a community of 1,000 or more members (Discord, Telegram, meetup group, forum, newsletter community)?",
+  "definition": "Stated member count and the person as founder or lead organiser."
+ },
+ {
+  "id": "LD5",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person built or run a community of 10,000 or more members?",
+  "definition": "Stated member count and the person as founder or lead organiser.",
+  "ask_if": {
+   "LD4": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "LD6",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person organised recurring events, meetups or hackathons with sponsor money or a prize pool?",
+  "definition": "Stated sponsors, prize pool or budget."
+ },
+ {
+  "id": "LD7",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person taught or mentored at scale (teaching assistant, taught 100 or more students, workshop series, bootcamp instructor, competition coach)?",
+  "definition": "Stated role and audience size."
+ },
+ {
+  "id": "LD8",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person captain a team (sports, quiz, debate, competition) to a ranked result?",
+  "definition": "Captain title plus a named result."
+ },
+ {
+  "id": "LD9",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person led a volunteer or non-profit initiative with stated impact (beneficiaries, funds raised, volunteers recruited)?",
+  "definition": "Lead role and stated numbers."
+ },
+ {
+  "id": "LD10",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Was the person a core team member of a founder-feeder student organisation (E-Cell or eDC, Enactus, an entrepreneurship club, or the core team of Mood Indigo, Techfest, Shaastra, Saarang, Rendezvous, Techkriti or Kshitij)?",
+  "definition": "Core team or above. General volunteers do not count."
+ },
+ {
+  "id": "LD11",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person manage 5 or more direct reports within 4 years of graduating?",
+  "definition": "Stated team size and dates."
+ },
+ {
+  "id": "LD12",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person run a programme, residency, cohort or hacker house for other people?",
+  "definition": "Named programme and the person as organiser."
+ },
+ {
+  "id": "TR0",
+  "kind": "info",
+  "tag": "",
+  "question": "Is there evidence that experienced or selective people have backed, endorsed, funded, joined or chosen this person?",
+  "definition": "Examples: named mentors or angels, ex-colleagues investing or joining, senior people recruited, faculty sponsorship, public endorsements. This gates the more specific questions in this family."
+ },
+ {
+  "id": "TR1",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person recruited notable mentors, advisors or angel investors (named founders, senior executives or well-known professors) to their venture or project?",
+  "definition": "Named people and their role.",
+  "ask_if": {
+   "TR0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "TR2",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Have former colleagues or a former manager invested in, joined, or co-founded with the person?",
+  "definition": "Stated in the evidence.",
+  "ask_if": {
+   "TR0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "TR3",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Has the person persuaded people more experienced than them (big tech, top lab, senior operator or Tier 1 institution backgrounds) to join their venture or project before funding or unpaid?",
+  "definition": "Named people or roles and their backgrounds.",
+  "ask_if": {
+   "TR0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "TR4",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person received a public recommendation or endorsement from a notable person (a founder, executive or professor) for their work?",
+  "definition": "LinkedIn recommendation, public post or quote, naming the endorser.",
+  "ask_if": {
+   "TR0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "TR5",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Did a professor sponsor the person's project with lab access, funding or co-authorship, or serve as advisor or co-founder of their venture?",
+  "definition": "Named faculty member and role.",
+  "ask_if": {
+   "TR0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "TR6",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Was the person rehired by, or followed, a former manager or founder to a new company?",
+  "definition": "Same manager or founder at two employers, stated or evident.",
+  "ask_if": {
+   "TR0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "TR7",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Is the person followed, starred or publicly engaged with by respected engineers, researchers or founders (visible in followers, stars or replies)?",
+  "definition": "Named respected accounts in the evidence.",
+  "ask_if": {
+   "TR0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "PG1",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Is the person a member or alumnus of an Indian taste-filtered builder cluster (Lossfunk, Lagrange Point, Forge, Campus Fund, Dorm Room Fund, The Residency, HSR Hackers, Grad Capital)?",
+  "definition": "Named programme, fellowship or residency."
+ },
+ {
+  "id": "PG2",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person taken part in an AI-safety research programme (MATS, LASR, SPAR, Atlas, Apart sprint with a top finish or paper, FAR AI, Cooperative AI Fellowship, EleutherAI SOAR, Constellation, ERA Cambridge, PIBBSS, UK AISI)?",
+  "definition": "Named programme and dates."
+ },
+ {
+  "id": "PG3",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person received a microgrant or small no-strings grant (Manifund, 1517 Medici, 776, Exception Raised, Hummingbird, Magnificent microgrant, Fast Grants, Interact)?",
+  "definition": "Named grant."
+ },
+ {
+  "id": "PG4",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person convert a grant into a dated, public artifact within 6 months of receiving it?",
+  "definition": "Named grant plus a shipped repo, paper, product or demo tied to it."
+ },
+ {
+  "id": "PG5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person received an Indian government innovation grant (BIRAC BIG, DST NIDHI-PRAYAS or EIR, iDEX, Startup India Seed Fund, MeitY SAMRIDH or TIDE, Atal Innovation Mission)?",
+  "definition": "Named grant."
+ },
+ {
+  "id": "PG6",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person been selected for a student venture or talent fellowship (Contrary fellow, Neo Scholar, Kleiner Perkins Fellow, a16z, Sequoia or Accel scout, Rise, Atlas Fellowship, Non-Trivial, Sigma Squared, Pioneer winner)?",
+  "definition": "Named programme."
+ },
+ {
+  "id": "PG7",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person received a prestigious academic scholarship (Fulbright-Nehru, Chevening, Commonwealth, Knight-Hennessy, Marshall, Inlaks, JN Tata Endowment, KC Mahindra, Aditya Birla, Reliance Foundation, Tata Scholarship)?",
+  "definition": "Named scholarship. Rhodes, Schwarzman and Gates Cambridge are a separate question."
+ },
+ {
+  "id": "PG8",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person been named to a selective public honours list (Forbes 30 Under 30, MIT Technology Review Innovators Under 35, TIME100 Next)?",
+  "definition": "Named list and year."
+ },
+ {
+  "id": "PG9",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person been named a Google Developer Expert, Microsoft MVP, GitHub Star or AWS Hero?",
+  "definition": "Named title."
+ },
+ {
+  "id": "PG10",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person received an industry or government PhD fellowship (Qualcomm Innovation Fellowship, NVIDIA Graduate Fellowship, Microsoft Research or Meta PhD Fellowship, Apple Scholars, Prime Minister's Research Fellowship, TCS Research Scholar)?",
+  "definition": "Named fellowship. The Google PhD Fellowship is a separate question."
+ },
+ {
+  "id": "PG11",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Has the person received an AI Grant or been a South Park Commons member or founder fellow?",
+  "definition": "Named programme."
+ },
+ {
+  "id": "VE1",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person take one of their own projects or ventures from zero to a notable stated metric within 12 months (users, revenue, stars, followers)?",
+  "definition": "Start date and metric date must both be stated or evident."
+ },
+ {
+  "id": "VE2",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person ship 3 or more distinct dated launches or projects within a single 12-month window?",
+  "definition": "Count dated launches."
+ },
+ {
+  "id": "VE3",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person's most notable achievement happen within the last 18 months, at least matching any earlier peak?",
+  "definition": "Compare dated achievements. Rewards a rising trajectory over an early peak."
+ },
+ {
+  "id": "VE4",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person produced public artifacts (repos, papers, posts, launches) in each of at least 3 different calendar years?",
+  "definition": "Dated artifacts across years."
+ },
+ {
+  "id": "VE5",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Does the person have 1,000 or more GitHub contributions in the last year?",
+  "definition": "Contribution total in the GitHub evidence."
+ },
+ {
+  "id": "VE6",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person move into a new field and produce a notable artifact in it within 12 months?",
+  "definition": "Dated start in the new field and a dated artifact."
+ },
+ {
+  "id": "VE7",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Does the person have a chain of at least 2 linked achievements where one led to a bigger next one (for example hackathon to fellowship to paper, microgrant to artifact to leaderboard, side project to acquisition)?",
+  "definition": "The link must be stated or evident from dates."
+ },
+ {
+  "id": "DT0",
+  "kind": "info",
+  "tag": "",
+  "question": "Is there evidence that the person reached a notable outcome from a less advantaged starting point (non-elite institution, self-taught path, or a disadvantage they describe themselves)?",
+  "definition": "Judge only from institutions, roles and what the person writes about themselves. Never infer from names, photos, location, caste, religion, gender or nationality. This gates the more specific questions in this family."
+ },
+ {
+  "id": "DT1",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person study at a non-Tier-1 institution and then reach an elite outcome (A* paper, frontier lab, T1 HFT, selective fellowship, top-tier VC-backed founding role, or admission to a global top-50 graduate programme)?",
+  "definition": "Tier 1 is IITs, IISc, BITS Pilani (all campuses), IIIT Hyderabad, NIT Trichy, NIT Surathkal, NIT Warangal; IIMs for MBA, plus global top-50 universities.",
+  "ask_if": {
+   "DT0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "DT2",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person build substantial technical work without a CS or engineering degree (self-taught into software, hardware or ML)?",
+  "definition": "For example a commerce graduate who wrote a compiler or shipped a full-stack product. Bootcamp completion alone is No.",
+  "ask_if": {
+   "DT0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "DT3",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person explicitly describe a disadvantaged starting point (first in family to attend college, scholarship-funded education, supporting family) alongside their achievements?",
+  "definition": "Only when the person states it. Never infer it.",
+  "ask_if": {
+   "DT0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "DT4",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person state that they worked to fund their own education or started earning before or during college?",
+  "definition": "Only when the person states it.",
+  "ask_if": {
+   "DT0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "UC1",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person drop out of, or leave early, a named top programme (an IIT or Tier 1 institution, a global top-50 university, or a PhD at a top school) to build or join a startup?",
+  "definition": "Stated dropout or leave plus what they did next."
+ },
+ {
+  "id": "UC2",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person decline or defer a stated prestigious offer (quant, big tech or MBB pre-placement offer, PhD admission, graduate school) to build or take an unconventional path?",
+  "definition": "The offer and the decision must both be stated."
+ },
+ {
+  "id": "UC3",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person switch fields and produce a real artifact in the new one (for example physics to ML with a paper or merged PR, or law to software with a shipped product)?",
+  "definition": "The old field and the new-field artifact must both be evident."
+ },
+ {
+  "id": "UC4",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person walk away from a family business, family profession or elite sports career to build?",
+  "definition": "Stated by the person."
+ },
+ {
+  "id": "UC5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person deliberately move back to India from a degree or job abroad to build or join an Indian startup?",
+  "definition": "Dated move from a foreign role or degree to an Indian startup or venture."
+ },
+ {
+  "id": "UC6",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person take a stated pay cut, or self-fund a period of 6 months or more, to build?",
+  "definition": "Stated or evident from a gap with a dated artifact."
+ },
+ {
+  "id": "UC7",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person have notable output in two unrelated domains (for example ML research and published music, CS and economics research, engineering and published fiction)?",
+  "definition": "Each domain needs a public artifact or recognition."
+ },
+ {
+  "id": "UC8",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Is the person a former government, civil services or armed forces officer who went on to build or scale something?",
+  "definition": "Officer role plus a later building or scaling role."
+ },
+ {
+  "id": "UC9",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person use a gap year or sabbatical to build or explore, with a dated artifact from that period?",
+  "definition": "Stated gap plus an artifact."
+ },
+ {
+  "id": "AU1",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person have 5,000 or more followers on X with first-person posts about their own work?",
+  "definition": "Follower count in the X evidence. Accounts that mainly repost others do not count."
+ },
+ {
+  "id": "AU2",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Does the person have 50,000 or more followers on X with first-person posts about their own work?",
+  "definition": "Follower count in the X evidence.",
+  "ask_if": {
+   "AU1": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "AU3",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Does the person run a YouTube channel with 10,000 or more subscribers, or a podcast with a stated audience of similar size?",
+  "definition": "Stated or visible count."
+ },
+ {
+  "id": "AU4",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Does the person run a YouTube channel with 100,000 or more subscribers?",
+  "definition": "Stated or visible count.",
+  "ask_if": {
+   "AU3": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "AU5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person run a newsletter or blog with 1,000 or more subscribers, or has a post of theirs reached 50,000 views or the Hacker News front page?",
+  "definition": "Stated numbers or named post."
+ },
+ {
+  "id": "AU6",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person publish build logs or technical write-ups with real numbers, or post-mortems of their own work?",
+  "definition": "Posts with concrete metrics, methods or failures."
+ },
+ {
+  "id": "AU7",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person written substantive posts on LessWrong, the Alignment Forum or the EA Forum (50 or more karma on a post)?",
+  "definition": "Named post and karma."
+ },
+ {
+  "id": "AU8",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person given an invited talk at a major technical venue (PyCon, JSConf, KubeCon, AI Engineer Summit, an A* conference workshop, DEF CON, Black Hat, Nullcon, FOSSASIA)?",
+  "definition": "Named talk and venue. TEDx and college events do not count."
+ },
+ {
+  "id": "AU9",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person published a specific, non-consensus thesis about a technology or market, with reasoning?",
+  "definition": "A post, essay or talk that argues a contrarian position concretely. Generic trend commentary is No."
+ },
+ {
+  "id": "AU10",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Does the person have 10,000 or more LinkedIn followers with original posts about their own work?",
+  "definition": "Follower count and posts in the LinkedIn evidence."
+ },
+ {
+  "id": "AU11",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did the person build an audience first and then launch a product to it with a stated result?",
+  "definition": "Audience evidence plus a launch with stated signups, sales or users."
+ },
+ {
+  "id": "AU12",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person have a Stack Overflow, MathOverflow or other Stack Exchange reputation of 5,000 or more?",
+  "definition": "Reputation shown in the evidence."
+ },
+ {
+  "id": "AU13",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person been featured by name in national or major tech press for their work (TechCrunch, The Economic Times, Mint, YourStory, Inc42, The Verge, Wired)?",
+  "definition": "Named article about the person or their project. Paid or self-published features do not count."
+ },
+ {
+  "id": "ME1",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person spent 2 to 6 years in a customer-facing or operations role in an AI-disruptible traditional industry (healthcare, insurance, logistics, manufacturing, mining, oil and gas, construction, agriculture, legal, accounting, payments compliance, energy)?",
+  "definition": "Dated roles in that industry."
+ },
+ {
+  "id": "ME2",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Is the person a licensed or trained professional (doctor, lawyer, chartered accountant, pharmacist, civil engineer, architect) who has shipped software or tools for their own domain?",
+  "definition": "Professional credential plus a domain artifact (for example FHIR, HL7 or DICOM tools, legal parsing, BIM tooling)."
+ },
+ {
+  "id": "ME3",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Does the person have a stated operating role in a family business in an industrial or traditional sector?",
+  "definition": "Stated role and scope. Growing up around it without a role is No."
+ },
+ {
+  "id": "ME4",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person spent 2 or more years at a technology company serving an industrial or niche market (logistics, agritech, manufacturing software, energy, maritime, construction tech, healthcare IT)?",
+  "definition": "Dated role and the company's market."
+ },
+ {
+  "id": "ME5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person combine research depth in a domain (PhD or papers) with industry exposure in the same domain (internship, consulting or job)?",
+  "definition": "Both must be evidenced in the same domain."
+ },
+ {
+  "id": "ME6",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person worked in government, policy or regulation (advised a ministry or regulator, NITI Aayog, iSPIRT, a policy think tank, or built on India Stack, ONDC, NPCI or a MeitY programme)?",
+  "definition": "Stated role."
+ },
+ {
+  "id": "ME7",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did the person spend 2 or more years at a strategy consulting firm focused on one sector?",
+  "definition": "Stated sector focus and dates."
+ },
+ {
+  "id": "RD1",
+  "kind": "info",
+  "tag": "",
+  "question": "Is the person currently enrolled in any degree programme (undergraduate, master's or PhD)?",
+  "definition": "Use education end dates and current roles. A stated future end date means enrolled. Context only: it never counts for or against."
+ },
+ {
+  "id": "RD2",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person have 1 to 3 years of full-time work experience after their first degree?",
+  "definition": "Sum of dated full-time, non-internship roles after graduation."
+ },
+ {
+  "id": "RD3",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the profile show active founder intent (states \"building something new\", \"stealth\", \"exploring\", \"looking for a co-founder\", or left their last role within 6 months with no new employer)?",
+  "definition": "Stated in the headline, about section, posts or role dates."
+ },
+ {
+  "id": "RD4",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Is the person currently not part of an active startup with co-founders (an individual, not a pre-formed team)?",
+  "definition": "No current founder or co-founder role with others. A solo side project is fine."
+ },
+ {
+  "id": "RD5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Is the person currently based abroad but tied to India (Indian undergraduate degree plus a recent Indian role, internship or co-authors, or a stated plan to return)?",
+  "definition": "Useful only in sets without the outside-India elimination."
+ },
+ {
+  "id": "AN1",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Does the profile show prestige credentials only: a Tier 1 or global top-50 institution or a big-name employer, but no self-initiated artifact, competitive rank, research output, owned metric or venture anywhere?",
+  "definition": "Pedigree without output. Any artifact, rank, paper, owned metric or venture makes this No."
+ },
+ {
+  "id": "AN2",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Has the person spent 5 or more continuous years at large established employers (more than 1,000 employees) with no side output, no promotion faster than standard, and no move to a startup?",
+  "definition": "Comfortable incumbency. Any side artifact, fast promotion or startup move makes this No."
+ },
+ {
+  "id": "AN3",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Has the person accepted or announced a PhD, faculty position or new full-time employee role starting within the next 6 months?",
+  "definition": "Stated in the evidence. Locked-in path lowers conversion."
+ },
+ {
+  "id": "AN4",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Is the person's most notable achievement 5 or more years old, with nothing comparable since?",
+  "definition": "Stalled trajectory. Compare dated achievements."
+ },
+ {
+  "id": "AN5",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Does the profile make large quantitative claims with no baseline, period, own role or link, or claims that contradict each other across sources?",
+  "definition": "Hype or unverifiable metrics. Flag for checking, never a verdict on honesty."
+ },
+ {
+  "id": "AN6",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Are the person's most prominent repositories mostly forks, tutorial clones, templates or README claims without substantive code?",
+  "definition": "Judge the top repositories by stars and pinning."
+ },
+ {
+  "id": "AN7",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Does the profile list 5 or more certificates, programme participations or hackathon entries with no win, artifact or follow-through from any of them?",
+  "definition": "Badge collecting. One real artifact or win makes this No."
+ },
+ {
+  "id": "AN8",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Is the person currently a founder of an active company that has raised USD 1 million or more in external funding?",
+  "definition": "Announced equity, SAFE or convertible rounds. Grants do not count. USD 3 million or more is a separate, hard question."
+ },
+ {
+  "id": "AN9",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Is the person visibly seeking employment as an employee (\"open to work\" for jobs, actively applying for roles, or seeking PhD admission)?",
+  "definition": "Stated in the headline, about section or posts."
+ },
+ {
+  "id": "AN10",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Does the person have 8 or more years of experience, senior titles, and no self-initiated artifact or owned outcome?",
+  "definition": "Senior operator profile without output."
+ },
+ {
+  "id": "INF1",
+  "kind": "info",
+  "tag": "",
+  "question": "Which archetype does the evidence lean towards?",
+  "definition": "Technical builder: the evidence is mostly code, research or hardware. Commercial operator: the evidence is mostly selling, growth, operations or leadership. Both: strong evidence of each.",
+  "choices": {
+   "Technical builder": "Evidence is mostly technical: code, research, hardware.",
+   "Commercial operator": "Evidence is mostly commercial: selling, growth, operations, leadership.",
+   "Both": "Strong evidence of both technical and commercial work."
+  }
+ },
+ {
+  "id": "ED17",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Did the person attend an elite pre-college research or mathematics programme (RSI, MIT PRIMES, SSP, PROMYS, Ross, Canada/USA Mathcamp)?",
+  "definition": "Named programme and year. Acceptance rates are a few percent."
+ },
+ {
+  "id": "ED18",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did the person win a campus-level award for entrepreneurship, leadership or all-round contribution (Entrepreneur or Student of the Year, Institute Blue, best all-rounder, a Chairman's or Dean's award for student activities)?",
+  "definition": "Named award from their institution. Academic-only medals are a separate question."
+ },
+ {
+  "id": "ED19",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Did the person receive a Director's Gold Medal (best all-round graduating student) at an IIT, IISc or IIIT Hyderabad?",
+  "definition": "Named medal. The President's Gold Medal and department top-3 are a separate question."
+ },
+ {
+  "id": "ED20",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person passed a CFA, FRM or CA level alongside a technical degree or technical role?",
+  "definition": "Stated exam level plus an engineering or science degree or technical job."
+ },
+ {
+  "id": "ED21",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person studied or researched at a Gulf AI university (MBZUAI, KAUST, KFUPM, HBKU or QCRI, NYU Abu Dhabi, Texas A&M Qatar)?",
+  "definition": "Degree or research role stated."
+ },
+ {
+  "id": "CP21",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person reached national level in a performing or visual art (national competition winner, Trinity or ABRSM Grade 8 with distinction, a released album or screened film with stated audience)?",
+  "definition": "Named award, grade or release."
+ },
+ {
+  "id": "CP22",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Did the person finish in the top 10 at an ICPC Asia regional contest (for example Amritapuri, Kanpur, Chennai, Kolkata, Dhaka)?",
+  "definition": "Named regional and rank. Qualifying for the regional is a separate question."
+ },
+ {
+  "id": "CP23",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person hold a WCA national speedcubing record or a national championship podium, or a top national ranking in a memory sport?",
+  "definition": "WCA or named championship result."
+ },
+ {
+  "id": "RS16",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person published research as an independent or unaffiliated researcher that gained citations or adoption?",
+  "definition": "Paper or technical report with no institutional affiliation (or \"independent researcher\"), plus citations, stars or use by others."
+ },
+ {
+  "id": "RS17",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person's research been picked up externally (cited in a frontier-lab technical report, or covered by Nature News, Quanta, MIT Technology Review or similar)?",
+  "definition": "Named citing report or article."
+ },
+ {
+  "id": "OS13",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Is an open-source project the person leads used by named companies, used by 100 or more dependent repositories, or in a CNCF, Apache or Linux Foundation programme?",
+  "definition": "Adopter list, \"used by\" count or foundation status in the evidence."
+ },
+ {
+  "id": "OS14",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person maintained a personal project with commits or releases spanning 2 or more years?",
+  "definition": "First and last commit or release dates at least 2 years apart on a repo they own."
+ },
+ {
+  "id": "OJ14",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person build an unrequested public-good or crisis tool with stated usage (for example a vaccine slot finder, oxygen or bed tracker, flood-relief map, election data tool, open civic dataset)?",
+  "definition": "Public tool plus stated users or coverage.",
+  "ask_if": {
+   "OJ0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK11",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Does the person keep a personal site or lab page with 10 or more experiments, demos or technical notes?",
+  "definition": "Visible list of experiments on their site.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "HK12",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person made 1,000 or more Wikipedia edits, or sustained contributions to OpenStreetMap or another knowledge commons?",
+  "definition": "Edit count or contributor page.",
+  "ask_if": {
+   "HK0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "FT12",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Is the person a named contributor on a foundation-model card or technical report (for example Llama, Gemma, OLMo, Sarvam, Krutrim, AI4Bharat IndicTrans or IndicBERT, BharatGen)?",
+  "definition": "Name in the contributor list of the report or model card."
+ },
+ {
+  "id": "FT13",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Did the person create a dataset or benchmark that others use (20 or more citations or 1,000 or more downloads)?",
+  "definition": "Named dataset or benchmark with usage."
+ },
+ {
+  "id": "FT14",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person produced 3 or more artifacts in one frontier sub-area (for example GPU kernels, RISC-V, CRISPR tooling, robot control, inference compilers)?",
+  "definition": "Count repos, papers or posts in the same narrow area."
+ },
+ {
+  "id": "FT15",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person trained a model of 1 billion or more parameters, or run distributed training on 64 or more GPUs, with a public artifact or report?",
+  "definition": "Stated scale plus a link, model card or report."
+ },
+ {
+  "id": "FT16",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person's robot, drone or device gone through field trials or a paying customer pilot?",
+  "definition": "Named pilot, customer or field deployment."
+ },
+ {
+  "id": "CA18",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did the person join a product, operations or strategy role through campus placement at a top non-tech employer (ITC, P&G, HUL, Flipkart product or ops, Goldman Sachs strategy, MBB)?",
+  "definition": "First role after graduation at a named employer."
+ },
+ {
+  "id": "CA19",
+  "kind": "preference",
+  "tag": "S",
+  "question": "Did the person join a company before its Series A that later became a unicorn or raised Series C or more?",
+  "definition": "Join date before the company's Series A, plus its later round or valuation stated or verifiable."
+ },
+ {
+  "id": "CA20",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Was the person an early hire (first 20) at a company whose founder had a prior exit or unicorn?",
+  "definition": "Employee number or join date, plus the founder's prior outcome."
+ },
+ {
+  "id": "CM11",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "Did the person collect payments, deposits or paid pilots before their product existed (pre-orders, paying design partners)?",
+  "definition": "Stated in the evidence."
+ },
+ {
+  "id": "FD9",
+  "kind": "preference",
+  "tag": "S, CEO",
+  "question": "After a venture of theirs ended, did the person take a more ambitious next step within 12 months (a bigger new venture, a founding role, or a senior role at a top startup)?",
+  "definition": "Dated end of one venture and start of the next step."
+ },
+ {
+  "id": "FD10",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Did a venture the person founded pivot and then reach users or revenue in the new direction?",
+  "definition": "Stated pivot plus post-pivot traction."
+ },
+ {
+  "id": "VE8",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person go from start to public launch or first customer within 90 days, or ship a working demo within 7 days of a major model, API or hardware release?",
+  "definition": "Dates must be stated or visible."
+ },
+ {
+  "id": "VE9",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Is each of the person's successive roles or achievements more selective or larger in scope than the last, with no plateau of 3 or more years?",
+  "definition": "Compare dated roles and achievements."
+ },
+ {
+  "id": "VE10",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person materially improve on a re-attempt (for example retook an exam or competition and reached a top rank, or reapplied to a selective programme and got in)?",
+  "definition": "Both attempts must be evident."
+ },
+ {
+  "id": "VE11",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Was the person building in a field 2 or more years before it went mainstream (for example LLM work before November 2022, CUDA before 2021, drones before 2019)?",
+  "definition": "Dated artifact in the field."
+ },
+ {
+  "id": "UC10",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person documented working around or changing an institutional rule or system (got a policy changed, used RTI to obtain data, got a course or lab created, got hardware donated)?",
+  "definition": "Described by the person with a concrete result. This is the YC \"hacked a non-computer system\" signal."
+ },
+ {
+  "id": "UC11",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person create their own opportunity outside a formal programme (cold-emailed their way into a lab, startup or project and then produced output there)?",
+  "definition": "Stated by the person plus an output from that role."
+ },
+ {
+  "id": "DT5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Did the person enter through a diploma or lateral-entry route and then reach strong technical or commercial outcomes?",
+  "definition": "Diploma or lateral entry stated on the education entry.",
+  "ask_if": {
+   "DT0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "AU14",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Does the person have 100 or more paying subscribers to their newsletter, course or community?",
+  "definition": "Stated paying-subscriber count."
+ },
+ {
+  "id": "AU15",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person posted regular progress updates (at least every two weeks) on one project for 3 months or more?",
+  "definition": "Dated build-in-public posts, changelogs or release notes."
+ },
+ {
+  "id": "PG12",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person received compute or research credits through a selective programme (Google TPU Research Cloud, Fast Grants, OpenAI or Anthropic researcher access, Modal or Lambda research credits)?",
+  "definition": "Named programme."
+ },
+ {
+  "id": "RD6",
+  "kind": "info",
+  "tag": "",
+  "question": "Has the person completed at least one undergraduate degree?",
+  "definition": "Use education end dates in the past. Context only: it never counts for or against."
+ },
+ {
+  "id": "AN11",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Has the person held 3 or more non-founder roles of under 12 months each with no title or scope increase and no stated reason (acquisition, shutdown)?",
+  "definition": "Serial short tenure without progression."
+ },
+ {
+  "id": "AN12",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Does the person hold a founder, CEO, CTO or \"Head of\" title at an entity with no website, product, users, funding or team evidence?",
+  "definition": "Inflated title at a phantom company."
+ },
+ {
+  "id": "AN13",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Are the person's highlighted awards or papers mainly from pay-to-play bodies or predatory journals (vanity \"achiever\" awards, unknown under-40 magazines, IJERT, IJSR, IJRASET-type journals, design-patent publications only)?",
+  "definition": "Signal laundering. A real competitive award or reputable venue makes this No."
+ },
+ {
+  "id": "AN14",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Does the headline or about section stack buzzwords or titles (AI, Web3, quantum, \"visionary\", \"serial entrepreneur\") with no matching artifact, or claim \"stealth\" for 18 months or more with nothing public?",
+  "definition": "Talk without artifacts."
+ },
+ {
+  "id": "AN15",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Is the person mainly an engagement-farming creator (high-volume generic or templated posts, career-advice influencing) with no building output?",
+  "definition": "No artifacts behind the content."
+ },
+ {
+  "id": "AN16",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Is meme-coin, NFT-drop or airdrop promotion the person's main visible activity?",
+  "definition": "Speculative-asset promotion."
+ },
+ {
+  "id": "AN17",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Does the person currently hold 3 or more concurrent active founder roles?",
+  "definition": "Lack of focus. Count founder roles with no end date."
+ },
+ {
+  "id": "INF2",
+  "kind": "info",
+  "tag": "",
+  "question": "Are the person's olympiad claims only from paid school olympiads (SOF \"International Mathematics Olympiad\", NSO, NCO, Silverzone, Unified Council) rather than the official IMO/IOI pipeline?",
+  "definition": "Context guard for the olympiad questions: the official pipeline runs through IOQM, INMO, INOI and the HBCSE camps."
+ },
+ {
+  "id": "KN0",
+  "kind": "info",
+  "tag": "",
+  "question": "Is there public evidence that the person has written or optimised GPU or accelerator code (CUDA, Triton, CuTe or CUTLASS, ROCm or HIP, Metal or Vulkan compute, Mojo, JAX Pallas, Trainium NKI) or built an inference-serving system?",
+  "definition": "Repos, pull requests, papers, posts or role descriptions count. Calling a library such as PyTorch or Hugging Face from Python without writing GPU code or serving infrastructure is No."
+ },
+ {
+  "id": "KN1",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person published a GPU kernel speedup measured against a strong baseline (cuBLAS, cuDNN, CUTLASS, rocBLAS, hipBLASLt, FlashAttention or torch.compile), with the hardware and method stated?",
+  "definition": "The baseline must be a vendor library or a state-of-the-art kernel, and the GPU model must be named. Speedups only against naive PyTorch, unoptimised code or their own earlier version are No.",
+  "ask_if": {
+   "KN0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "KN2",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person had GPU kernel or inference-engine code merged into a widely used project (vLLM, SGLang, llama.cpp or ggml, FlashInfer, Triton, CUTLASS, ThunderKittens, tinygrad, PyTorch, TensorRT-LLM, ROCm or AITER, MLX, JAX)?",
+  "definition": "A merged pull request that changes kernels, the runtime, scheduling, memory management or another performance-critical path. Docs, tests, examples and typo fixes are No.",
+  "ask_if": {
+   "KN0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "KN3",
+  "kind": "preference",
+  "tag": "M, CTO",
+  "question": "Has the person written kernels for hardware or number formats released in the last 24 months (Hopper or Blackwell features such as TMA, WGMMA or tcgen05; FP8, MXFP4 or NVFP4; AMD MI300 or MI355; TPU; Trainium)?",
+  "definition": "The code, write-up or role must target one of these features or devices directly. Running a model on such hardware without writing kernels for it is No.",
+  "ask_if": {
+   "KN0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "KN4",
+  "kind": "override",
+  "tag": "",
+  "question": "Has the person placed in the top 10 or won a prize in a GPU kernel competition or public kernel leaderboard (GPU MODE or KernelBot, AMD Developer Challenge or E2E Model Speedrun, NVIDIA NVFP4 hackathon, Tensara)?",
+  "definition": "A ranked result or prize stated by the person or the organiser. Taking part without a ranked result is No.",
+  "ask_if": {
+   "KN0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "KN5",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Do other people use the person's kernel or inference work (issues or pull requests from others, downstream dependents, cited in another project's benchmarks, or adopted by a named company)?",
+  "definition": "Evidence must come from accounts or organisations other than the person. Stars alone are No.",
+  "ask_if": {
+   "KN0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "KN6",
+  "kind": "preference",
+  "tag": "S, CTO",
+  "question": "Has the person worked on GPU or accelerator kernels, compilers, drivers or performance libraries at a chip or AI-infrastructure company (NVIDIA, AMD, Qualcomm, Intel, Arm, MediaTek, Google TPU, AWS Annapurna, Tenstorrent, Cerebras, Groq, SambaNova, Together AI, Fireworks, Modal, Baseten, Simplismart)?",
+  "definition": "Full-time role or internship. The role or team description must name kernels, compilers, drivers, CUDA, ROCm or performance work. A company name alone is No."
+ },
+ {
+  "id": "KN7",
+  "kind": "preference",
+  "tag": "M",
+  "question": "Has the person published a write-up of GPU performance work with profiler evidence (Nsight, rocprof, roofline analysis) or a step-by-step optimisation log?",
+  "definition": "A blog post, README or paper that shows measurements for each optimisation step. A list of results with no explanation is No.",
+  "ask_if": {
+   "KN0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "KN8",
+  "kind": "preference",
+  "tag": "M, CEO",
+  "question": "Has the person framed kernel or inference work in cost or user terms (cost per token, GPU-hours saved, serving cost, a latency target for a real product), or done it for a named user or customer outcome?",
+  "definition": "The cost, user or customer link must be stated by the person. Raw speedup numbers alone are No.",
+  "ask_if": {
+   "KN0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "KN9",
+  "kind": "info",
+  "tag": "",
+  "question": "Which kernel-talent sub-archetype fits the person best?",
+  "definition": "Corporate engineer: GPU work mainly inside an employer. Indie builder: self-initiated public GPU projects. Competition performer: kernel contest or leaderboard results. OSS maintainer: maintains or heavily contributes to a widely used inference or kernel project. Academic researcher: GPU work mainly as papers. Unclear: no GPU evidence or no single dominant pattern.",
+  "choices": {
+   "Corporate engineer": "GPU work is mainly inside an employer.",
+   "Indie builder": "GPU work is mainly self-initiated public projects.",
+   "Competition performer": "GPU work is mainly kernel contest or leaderboard results.",
+   "OSS maintainer": "Maintains or heavily contributes to a widely used inference or kernel project.",
+   "Academic researcher": "GPU work is mainly published papers.",
+   "Unclear": "No GPU evidence, or no single dominant pattern."
+  }
+ },
+ {
+  "id": "KN10",
+  "kind": "conditional",
+  "tag": "ANTI",
+  "question": "Is the person's GPU work limited to tutorial, course or challenge exercises (PMPP book exercises, \"100 days of CUDA\"-style logs, course assignments) with no original kernel benchmarked against a library baseline?",
+  "definition": "Yes only if every GPU artifact is an exercise or a re-typed tutorial and none is compared with cuBLAS, cuDNN, CUTLASS, rocBLAS, hipBLASLt, FlashAttention or torch.compile.",
+  "ask_if": {
+   "KN0": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "IK1",
+  "kind": "info",
+  "tag": "",
+  "question": "Is the person currently enrolled at IIT Kanpur, and in which graduation year?",
+  "definition": "Use LinkedIn education dates, GitHub bio, personal site and any iitk.ac.in evidence. A four-year programme entered in 2023 graduates in 2027; a five-year dual degree entered in 2022 also graduates in 2027. An alumni email address alone is not evidence of current enrolment. No clear evidence -> Unknown.",
+  "choices": {
+   "2027": "Currently at IIT Kanpur and expected to graduate in 2027 (entered 2023 on a four-year programme, or 2022 on a dual degree).",
+   "2028": "Currently at IIT Kanpur and expected to graduate in 2028.",
+   "2029 or later": "Currently at IIT Kanpur and expected to graduate in 2029 or later.",
+   "Graduated": "Has completed a degree at IIT Kanpur and is not currently enrolled there.",
+   "Not at IIT Kanpur": "No evidence of any enrolment at IIT Kanpur."
+  },
+  "fires_on": []
+ },
+ {
+  "id": "IK2",
+  "kind": "preference",
+  "tag": "",
+  "question": "Is the person graduating in 2027 (entered IIT Kanpur in 2023 on a four-year programme, or in 2022 on a dual degree)?",
+  "definition": "Highest-weight batch. Use education dates. A 2022 dual-degree entrant and a 2023 four-year entrant are treated alike. Evidence of a different batch or no IIT Kanpur enrolment -> No. No clear dates -> Unknown."
+ },
+ {
+  "id": "IK3",
+  "kind": "preference",
+  "tag": "",
+  "question": "Is the person graduating from IIT Kanpur in 2028?",
+  "definition": "Secondary pool. Use education dates. Entered 2024 on a four-year programme or 2023 on a dual degree. Evidence of a different batch or no IIT Kanpur enrolment -> No. No clear dates -> Unknown."
+ },
+ {
+  "id": "IK4",
+  "kind": "preference",
+  "tag": "",
+  "question": "Has the person built or maintained developer tooling such as a CLI, SDK, compiler or language tooling, build or CI system, linter, editor extension or package manager, with public evidence of use?",
+  "definition": "Repos, merged PRs, package registry listings, stars, issues from other users. Course assignments and tutorial clones do not count."
+ },
+ {
+  "id": "IK5",
+  "kind": "preference",
+  "tag": "",
+  "question": "Has the person built or contributed to AI infrastructure: inference serving, training infrastructure, GPU or accelerator kernels, model compilers, orchestration, evaluation infrastructure, agent frameworks or MCP servers?",
+  "definition": "Repos, merged PRs, papers, posts or role descriptions. Calling a hosted API or a library such as PyTorch or Hugging Face without building infrastructure around it is No."
+ },
+ {
+  "id": "IK6",
+  "kind": "override",
+  "tag": "",
+  "question": "Is the person's AI infra work substantial: sustained commits, real users, or merged changes into a widely used project?",
+  "definition": "Judge depth, not topic. A one-off fork, a tutorial reproduction or a single small fix is No. Several months of commits, other people's issues and PRs, or a merged change to core logic of a widely used project is Yes.",
+  "ask_if": {
+   "IK5": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "IK7",
+  "kind": "preference",
+  "tag": "",
+  "question": "Has the person done hardware work with public output: FPGA design, RTL in Verilog, SystemVerilog or Chisel, or silicon design (HDL repositories, an open-source core, a tape-out)?",
+  "definition": "Repos, homepage project pages and LinkedIn. Lab-course exercises with no original design do not count."
+ },
+ {
+  "id": "IK8",
+  "kind": "preference",
+  "tag": "",
+  "question": "Has the person trained, fine-tuned or evaluated a vision-language-action or robot learning model, or built a robotics project beyond coursework?",
+  "definition": "Look for released weights, a reproducible training repository, a competition result or a deployed robot. Coursework only -> No."
+ },
+ {
+  "id": "IK9",
+  "kind": "override",
+  "tag": "",
+  "question": "Is at least one merged PR a substantial change to core logic in a frontier repository (not docs, typos or small fixes), with real review discussion?",
+  "definition": "Use the merged pull requests in the GitHub evidence. Frontier means a widely used AI infra, compiler, proof assistant, HDL, robot learning, interpretability or devtools repository. Docs, tests, typos, CI config and translations do not count.",
+  "ask_if": {
+   "OS1": [
+    "Yes"
+   ]
+  }
+ },
+ {
+  "id": "IK10",
+  "kind": "preference",
+  "tag": "",
+  "question": "Is there public evidence of serious work in another frontier field not covered above, for example mechanistic interpretability, quantum software, programmable networking, or a new database or storage engine?",
+  "definition": "Repos, notebooks, papers, Alignment Forum or LessWrong posts, or a working system with tests. A README with no working code is No."
+ },
+ {
+  "id": "IK11",
+  "kind": "preference",
+  "tag": "",
+  "question": "Has the person interned or worked on an AI infra or devtools team at a company where that is the core product (for example NVIDIA, Modal, Together, Anyscale, Databricks, Fireworks, Baseten, Vercel, GitHub, JetBrains, or the infra or PyTorch teams at Google, Meta, Microsoft or Amazon)?",
+  "definition": "Use LinkedIn roles and project descriptions. The team and work must be infra or tooling, not a generic software role at a company that happens to do AI. Internships at HFT firms and frontier labs are covered by CA14."
+ },
+ {
+  "id": "IK12",
+  "kind": "info",
+  "tag": "",
+  "question": "Has the person accepted a full-time offer or pre-placement offer, or stated a firm plan such as a named PhD or master's admit?",
+  "definition": "Context for reachability, not a penalty. Use LinkedIn posts, bio lines and homepage text. Preferences or interviews in progress are No. Declining a prestigious offer to build is covered by UC2."
+ },
+ {
+  "id": "IK13",
+  "kind": "preference",
+  "tag": "",
+  "question": "Has the person published a measured performance improvement to infra or devtools, such as a faster build, compiler pass, serving throughput gain or lower latency, with benchmarks that others can reproduce?",
+  "definition": "Look for benchmark tables, profiling write-ups, PR descriptions with before and after numbers, or CI benchmark results. A claimed speedup with no numbers or method is No. GPU kernel speedups are also covered by KN1."
+ },
+ {
+  "id": "IK14",
+  "kind": "preference",
+  "tag": "",
+  "question": "Has the person published original technical write-ups on systems, ML infrastructure, compilers or tooling that show depth (a blog, long thread, or design doc), not tutorials or course notes?",
+  "definition": "Read the posts. A walkthrough of a well-known tutorial or a list of links is No. A post that explains a design decision, a bug hunt or a measured result is Yes."
+ },
+ {
+  "id": "IK15",
+  "kind": "preference",
+  "tag": "",
+  "question": "Has the person produced systems, programming-languages, architecture or ML-systems research output (a paper, preprint or workshop paper at venues such as MLSys, OSDI, SOSP, NSDI, PLDI, POPL, ASPLOS, ISCA or an A* workshop), or worked in a faculty lab on that topic with public output?",
+  "definition": "Use the paper list, arXiv, homepage and LinkedIn. A lab affiliation with no output is No. A student-authored workshop paper counts."
+ },
+ {
+  "id": "IK16",
+  "kind": "preference",
+  "tag": "",
+  "question": "Is a package or tool the person wrote used by others at scale: for example 10,000 or more monthly downloads on PyPI, npm or crates.io, or a Homebrew, Docker or VS Code Marketplace listing with real installs?",
+  "definition": "Use the registry pages if linked and the repository badges. Stars alone do not count. A package that only the person's own course or club uses is No."
+ },
+ {
+  "id": "IK17",
+  "kind": "preference",
+  "tag": "",
+  "question": "Is the person currently active: meaningful commits in at least 4 of the last 6 months, not a single spike or a gap of several months?",
+  "definition": "Use the contribution totals and the dates of recent repositories and merged PRs. A burst around a hackathon or an application deadline followed by silence is No. No dated evidence -> Unknown."
+ },
+ {
+  "id": "IB1",
+  "kind": "info",
+  "tag": "",
+  "question": "Is the person currently enrolled at IIT Bombay, and in which graduation year?",
+  "definition": "Use LinkedIn education dates, GitHub bio, personal site and any iitb.ac.in evidence. A four-year programme entered in 2023 graduates in 2027; a five-year dual degree entered in 2022 also graduates in 2027. First years entered in 2026. Participating in an IIT Bombay event (Techfest, E-Summit, e-Yantra) or taking an IIT Bombay online course or certificate is not enrolment. An alumni email address alone is not evidence of current enrolment. No clear evidence -> Unknown.",
+  "choices": {
+   "2027": "Currently at IIT Bombay and expected to graduate in 2027.",
+   "2028": "Currently at IIT Bombay and expected to graduate in 2028.",
+   "2029": "Currently at IIT Bombay and expected to graduate in 2029.",
+   "2030 or later": "Currently at IIT Bombay and expected to graduate in 2030 or later (first year, or a 2025 dual degree).",
+   "Graduated": "Has completed a degree at IIT Bombay and is not currently enrolled there.",
+   "Not at IIT Bombay": "No evidence of any enrolment at IIT Bombay (including event participants and online learners)."
+  },
+  "fires_on": []
+ }
+]

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screening Questions</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --panel: #ffffff; --text: #1d1d1b; --muted: #6b6b66; --line: #e3e2dd;
+    --accent: #2f5bd3; --accent-soft: #e8eefc; --danger: #b42318; --danger-soft: #fdecea;
+    --hard: #b42318; --conditional: #b25e09; --override: #6e3fc9; --preference: #2f5bd3; --info: #5f6b7a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --panel: #1f1f1d; --text: #ecebe6; --muted: #9a9993; --line: #33322f;
+      --accent: #7c9cf0; --accent-soft: #232c45; --danger: #f2827a; --danger-soft: #3a1f1d;
+      --hard: #f2827a; --conditional: #e9a55a; --override: #b293f2; --preference: #7c9cf0; --info: #a3adb9;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); padding: 12px 20px; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  h1 { font-size: 16px; margin: 0 12px 0 0; }
+  main { max-width: 1200px; margin: 0 auto; padding: 16px 20px 80px; }
+  select, input[type=text], input[type=search], textarea {
+    font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px;
+  }
+  textarea { width: 100%; resize: vertical; }
+  button { font: inherit; border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.danger { color: var(--danger); }
+  button:disabled { opacity: .5; cursor: default; }
+  .muted { color: var(--muted); }
+  .setbar { margin-top: 10px; }
+  .setbar input[type=text] { flex: 1; min-width: 240px; }
+  .dirty { color: var(--conditional); font-weight: 600; }
+  .error { background: var(--danger-soft); color: var(--danger); border-radius: 6px; padding: 8px 10px; margin: 10px 0; white-space: pre-wrap; }
+  .toolbar { margin: 4px 0 12px; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  td, th { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+  th { font-size: 12px; color: var(--muted); font-weight: 600; background: var(--bg); }
+  tr.off td:not(:first-child) { opacity: .55; }
+  .id { font-family: ui-monospace, Menlo, monospace; white-space: nowrap; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 10px; border: 1px solid currentColor; white-space: nowrap; }
+  .k-hard { color: var(--hard); } .k-conditional { color: var(--conditional); } .k-override { color: var(--override); }
+  .k-preference { color: var(--preference); } .k-info { color: var(--info); }
+  .sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .fire { color: var(--text); font-weight: 600; }
+  .cond { color: var(--accent); }
+  .indent { display: inline-block; }
+  dialog { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); width: min(760px, 94vw); padding: 0; }
+  dialog::backdrop { background: rgba(0,0,0,.35); }
+  .dlg-head { padding: 14px 18px; border-bottom: 1px solid var(--line); font-weight: 600; }
+  .dlg-body { padding: 14px 18px; max-height: 70vh; overflow: auto; }
+  .dlg-foot { padding: 12px 18px; border-top: 1px solid var(--line); display: flex; gap: 8px; justify-content: flex-end; }
+  label.field { display: block; margin: 0 0 12px; }
+  label.field > span { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  .grid2 { display: grid; grid-template-columns: 140px 1fr 120px; gap: 10px; }
+  .choice-row, .cond-row { display: flex; gap: 8px; margin-bottom: 6px; align-items: center; flex-wrap: wrap; }
+  .choice-row input:first-child { width: 200px; } .choice-row input:nth-child(2) { flex: 1; min-width: 200px; }
+  .box { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
+  .box > b { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+  .note { font-size: 12px; color: var(--muted); }
+  .checks label { margin-right: 12px; white-space: nowrap; }
+  @media (max-width: 640px) { .grid2 { grid-template-columns: 1fr; } td:nth-child(5), th:nth-child(5) { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <h1>Screening questions</h1>
+    <label>Set <select id="setSelect"></select></label>
+    <button id="newSetBtn">New set</button>
+    <button id="deleteSetBtn" class="danger">Delete set</button>
+    <span style="flex:1"></span>
+    <span id="count" class="muted"></span>
+    <span id="dirty" class="dirty"></span>
+    <button id="saveSetBtn" class="primary" disabled>Save set</button>
+  </div>
+  <div class="row setbar">
+    <input type="text" id="setDesc" placeholder="What this set is for">
+    <span id="setExtends" class="muted"></span>
+  </div>
+  <div id="setError" class="error" hidden></div>
+</header>
+<main>
+  <div class="row toolbar">
+    <input type="search" id="search" placeholder="Search questions" style="flex:1;min-width:200px">
+    <select id="kindFilter"><option value="">All kinds</option></select>
+    <label><input type="checkbox" id="onlySelected"> Only questions in this set</label>
+    <button id="newQBtn" class="primary">+ New question</button>
+  </div>
+  <table>
+    <thead><tr><th style="width:34px"></th><th style="width:70px">ID</th><th style="width:100px">Kind</th><th>Question</th><th style="width:60px"></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="note">Ticking a conditional question also ticks the questions it depends on; unticking a question unticks the ones that depend on it.
+    Kinds: <b>hard</b> eliminates, <b>conditional</b> deprioritises (unless an override fires), <b>override</b> is a strong signal,
+    <b>preference</b> is a signal, <b>info</b> only gathers context (for conditions and the summary). Bold answers are the ones that count.</p>
+</main>
+
+<dialog id="qDialog">
+  <form method="dialog" id="qForm">
+    <div class="dlg-head" id="qTitle">New question</div>
+    <div class="dlg-body">
+      <div id="qError" class="error" hidden></div>
+      <div class="grid2">
+        <label class="field"><span>ID</span><input type="text" id="qId" required></label>
+        <label class="field"><span>Kind</span><select id="qKind"></select></label>
+        <label class="field"><span>Tag (optional)</span><input type="text" id="qTag"></label>
+      </div>
+      <label class="field"><span>Question</span><textarea id="qText" rows="2" required></textarea></label>
+      <label class="field"><span>How Jev should decide (definition)</span><textarea id="qDef" rows="3"></textarea></label>
+      <div class="box">
+        <b>Answers</b>
+        <label><input type="radio" name="atype" value="yesno" checked> Yes / No</label>
+        <label style="margin-left:14px"><input type="radio" name="atype" value="choices"> Custom choices</label>
+        <div id="choicesBox" hidden style="margin-top:8px">
+          <div id="choiceRows"></div>
+          <button type="button" id="addChoice">+ Add choice</button>
+          <div class="note">Label and what it means. Unknown is always added.</div>
+        </div>
+      </div>
+      <div class="box" id="firesBox">
+        <b>Counts (eliminates / deprioritises / signals) when the answer is</b>
+        <div id="firesChecks" class="checks"></div>
+      </div>
+      <div class="box">
+        <b>Ask only if</b>
+        <div id="condRows"></div>
+        <button type="button" id="addCond">+ Add condition</button>
+        <div class="note">Asked only when every condition was answered confidently with one of the ticked answers. Otherwise it is skipped (no API call).</div>
+      </div>
+      <label id="addToSetLabel"><input type="checkbox" id="qAddToSet" checked> Add to set <b id="qSetName"></b></label>
+      <div class="note" id="editNote" hidden>Changing the question, definition or answers makes the next run ask it again.</div>
+    </div>
+    <div class="dlg-foot">
+      <button type="button" id="qDelete" class="danger">Delete</button>
+      <span style="flex:1"></span>
+      <button type="button" id="qCancel">Cancel</button>
+      <button type="submit" class="primary" id="qSave">Save question</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+let S = null, current = null, selected = new Set(), dirty = false, editing = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const byId = () => Object.fromEntries(S.bank.map(q => [q.id, q]));
+const labelsOf = q => [...Object.keys(q.choices || {Yes: 1, No: 1})];
+const firesOf = q => q.kind === 'info' ? [] : (q.fires_on || ['Yes']);
+
+async function api(path, body) {
+  const res = await fetch(path, body ? {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)} : {});
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || res.statusText);
+  return data;
+}
+
+function load(data, keepSet) {
+  S = data;
+  const names = Object.keys(S.sets);
+  if (!keepSet || !S.sets[current]) current = names.includes(current) ? current : (names.includes('default') ? 'default' : names[0]);
+  $('setSelect').innerHTML = names.map(n => `<option ${n === current ? 'selected' : ''}>${esc(n)}</option>`).join('');
+  $('kindFilter').innerHTML = '<option value="">All kinds</option>' + S.kinds.map(k => `<option>${k}</option>`).join('');
+  pickSet(current);
+}
+
+function pickSet(name) {
+  current = name;
+  const s = S.sets[name] || {ids: [], description: ''};
+  selected = new Set(s.ids);
+  $('setDesc').value = s.description || '';
+  $('setExtends').textContent = s.extends ? `extends "${s.extends}" (saved as additions/removals)` : '';
+  $('setError').hidden = !s.error; $('setError').textContent = s.error || '';
+  setDirty(false);
+  render();
+}
+
+function setDirty(v) { dirty = v; $('dirty').textContent = v ? 'Unsaved changes' : ''; $('saveSetBtn').disabled = !v; }
+
+function treeOrder() {
+  const q = byId(), kids = {}, roots = [];
+  S.bank.forEach(x => {
+    const parent = Object.keys(x.ask_if || {}).find(p => q[p] && p !== x.id);
+    parent ? (kids[parent] = kids[parent] || []).push(x) : roots.push(x);
+  });
+  const out = [], seen = new Set();
+  const walk = (x, depth) => { if (seen.has(x.id)) return; seen.add(x.id); out.push([x, depth]); (kids[x.id] || []).forEach(k => walk(k, depth + 1)); };
+  roots.forEach(r => walk(r, 0));
+  S.bank.forEach(x => walk(x, 0));
+  return out;
+}
+
+function answersLine(q) {
+  const fire = firesOf(q);
+  const parts = labelsOf(q).map(l => fire.includes(l) ? `<span class="fire">${esc(l)}</span>` : esc(l));
+  const cond = Object.entries(q.ask_if || {}).map(([p, ls]) => `<span class="cond">↳ only if ${esc(p)} = ${ls.map(esc).join(' or ')}</span>`);
+  return `<div class="sub">${parts.join(' / ')}${cond.length ? ' · ' + cond.join(' · ') : ''}</div>`;
+}
+
+function render() {
+  const term = $('search').value.toLowerCase(), kind = $('kindFilter').value, only = $('onlySelected').checked;
+  const rows = treeOrder().filter(([q]) =>
+    (!kind || q.kind === kind) && (!only || selected.has(q.id)) &&
+    (!term || (q.id + ' ' + q.question + ' ' + (q.definition || '')).toLowerCase().includes(term)));
+  $('rows').innerHTML = rows.map(([q, d]) => `
+    <tr class="${selected.has(q.id) ? '' : 'off'}">
+      <td><input type="checkbox" data-id="${esc(q.id)}" ${selected.has(q.id) ? 'checked' : ''}></td>
+      <td class="id">${esc(q.id)}</td>
+      <td><span class="badge k-${esc(q.kind)}">${esc(q.kind)}</span></td>
+      <td><span class="indent" style="padding-left:${d * 22}px">${d ? '↳ ' : ''}${esc(q.question)}</span>
+          <div style="padding-left:${d * 22}px">${answersLine(q)}</div></td>
+      <td><button type="button" data-edit="${esc(q.id)}">Edit</button></td>
+    </tr>`).join('') || '<tr><td colspan="5" class="muted">No questions match.</td></tr>';
+  const counts = S.kinds.map(k => [k, S.bank.filter(q => q.kind === k && selected.has(q.id)).length]).filter(([, n]) => n);
+  $('count').textContent = `${selected.size} selected` + (counts.length ? ' · ' + counts.map(([k, n]) => `${n} ${k}`).join(', ') : '');
+}
+
+function toggle(id, on) {
+  const q = byId();
+  if (on) {
+    const add = x => { if (selected.has(x)) return; selected.add(x); Object.keys(q[x]?.ask_if || {}).forEach(add); };
+    add(id);
+  } else {
+    const drop = x => { selected.delete(x); S.bank.filter(c => x in (c.ask_if || {})).forEach(c => selected.has(c.id) && drop(c.id)); };
+    drop(id);
+  }
+  setDirty(true);
+  render();
+}
+
+// ---------- question editor ----------
+function choiceRow(label = '', crit = '') {
+  const div = document.createElement('div');
+  div.className = 'choice-row';
+  div.innerHTML = `<input type="text" placeholder="Label" value="${esc(label)}"><input type="text" placeholder="What it means" value="${esc(crit)}"><button type="button">✕</button>`;
+  div.querySelector('button').onclick = () => { div.remove(); refreshFires(); };
+  div.querySelectorAll('input').forEach(i => i.oninput = refreshFires);
+  $('choiceRows').appendChild(div);
+}
+
+function formChoices() {
+  if (document.querySelector('input[name=atype]:checked').value === 'yesno') return null;
+  const out = {};
+  $('choiceRows').querySelectorAll('.choice-row').forEach(r => {
+    const [l, c] = r.querySelectorAll('input');
+    if (l.value.trim()) out[l.value.trim()] = c.value.trim() || null;
+  });
+  return out;
+}
+
+function refreshFires(keep) {
+  const prev = keep || [...$('firesChecks').querySelectorAll('input:checked')].map(i => i.value);
+  const labels = Object.keys(formChoices() || {Yes: 1, No: 1});
+  $('firesChecks').innerHTML = labels.map(l => `<label><input type="checkbox" value="${esc(l)}" ${prev.includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('');
+  $('choicesBox').hidden = document.querySelector('input[name=atype]:checked').value === 'yesno';
+  $('firesBox').hidden = $('qKind').value === 'info';
+}
+
+function condRow(pid = '', wanted = ['Yes']) {
+  const div = document.createElement('div');
+  div.className = 'cond-row';
+  const opts = S.bank.filter(q => q.id !== (editing && editing.id))
+    .map(q => `<option value="${esc(q.id)}" ${q.id === pid ? 'selected' : ''}>${esc(q.id)}: ${esc(q.question.slice(0, 70))}</option>`).join('');
+  div.innerHTML = `<select style="max-width:420px"><option value="">Choose a question</option>${opts}</select><span class="checks"></span><button type="button">✕</button>`;
+  const sel = div.querySelector('select'), checks = div.querySelector('.checks');
+  const fill = (keep) => {
+    const q = byId()[sel.value];
+    checks.innerHTML = q ? '= ' + labelsOf(q).map(l => `<label><input type="checkbox" value="${esc(l)}" ${keep.includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('') : '';
+  };
+  sel.onchange = () => fill(['Yes']);
+  div.querySelector('button').onclick = () => div.remove();
+  fill(wanted);
+  $('condRows').appendChild(div);
+}
+
+function openEditor(q) {
+  editing = q;
+  $('qTitle').textContent = q ? `Edit ${q.id}` : 'New question';
+  $('qError').hidden = true;
+  $('qId').value = q ? q.id : ''; $('qId').disabled = !!q;
+  $('qKind').innerHTML = S.kinds.map(k => `<option ${q ? (q.kind === k ? 'selected' : '') : (k === 'preference' ? 'selected' : '')}>${k}</option>`).join('');
+  $('qTag').value = q?.tag || ''; $('qText').value = q?.question || ''; $('qDef').value = q?.definition || '';
+  document.querySelector(`input[name=atype][value=${q?.choices ? 'choices' : 'yesno'}]`).checked = true;
+  $('choiceRows').innerHTML = '';
+  if (q?.choices) Object.entries(q.choices).forEach(([l, c]) => choiceRow(l, c || ''));
+  else { choiceRow(); choiceRow(); }
+  refreshFires(q ? firesOf(q).length ? firesOf(q) : ['Yes'] : ['Yes']);
+  $('condRows').innerHTML = '';
+  Object.entries(q?.ask_if || {}).forEach(([p, ls]) => condRow(p, ls));
+  $('qSetName').textContent = current || '';
+  $('addToSetLabel').hidden = !!q || !current;
+  $('editNote').hidden = !q; $('qDelete').hidden = !q;
+  $('qDialog').showModal();
+}
+
+async function saveQuestion(e) {
+  e.preventDefault();
+  const ask_if = {};
+  $('condRows').querySelectorAll('.cond-row').forEach(r => {
+    const pid = r.querySelector('select').value;
+    const ls = [...r.querySelectorAll('.checks input:checked')].map(i => i.value);
+    if (pid && ls.length) ask_if[pid] = ls;
+  });
+  const kind = $('qKind').value;
+  const fires = [...$('firesChecks').querySelectorAll('input:checked')].map(i => i.value);
+  const choices = formChoices();
+  const question = {
+    id: $('qId').value.trim(), kind, tag: $('qTag').value.trim(), question: $('qText').value.trim(),
+    definition: $('qDef').value.trim(), choices,
+    fires_on: kind === 'info' || (!choices && fires.length === 1 && fires[0] === 'Yes') ? null : fires, ask_if,
+  };
+  try {
+    const wasDirty = dirty, keepSel = new Set(selected);
+    const data = await api('/api/question', {question, is_new: !editing, add_to_set: !editing && $('qAddToSet').checked ? current : null});
+    $('qDialog').close();
+    S = data;
+    if (wasDirty) { selected = keepSel; if (!editing && $('qAddToSet').checked) selected.add(question.id); render(); }
+    else load(data, true);
+  } catch (err) { $('qError').hidden = false; $('qError').textContent = err.message; }
+}
+
+// ---------- events ----------
+$('rows').addEventListener('change', e => { if (e.target.dataset.id) toggle(e.target.dataset.id, e.target.checked); });
+$('rows').addEventListener('click', e => { if (e.target.dataset.edit) openEditor(byId()[e.target.dataset.edit]); });
+['search', 'kindFilter', 'onlySelected'].forEach(id => $(id).addEventListener('input', render));
+$('setSelect').onchange = e => {
+  if (dirty && !confirm('Discard unsaved changes to this set?')) { e.target.value = current; return; }
+  pickSet(e.target.value);
+};
+$('setDesc').oninput = () => setDirty(true);
+$('saveSetBtn').onclick = async () => {
+  try {
+    const s = S.sets[current] || {};
+    load(await api('/api/set', {name: current, ids: [...selected], description: $('setDesc').value, extends: s.extends}), true);
+  } catch (err) { $('setError').hidden = false; $('setError').textContent = err.message; }
+};
+$('newSetBtn').onclick = async () => {
+  const name = prompt('Name for the new set (lowercase, e.g. oss-scout):');
+  if (!name) return;
+  const base = prompt(`Start from which set? Leave empty for an empty set.\nSets: ${Object.keys(S.sets).join(', ')}`, current || '');
+  try {
+    const ids = base && S.sets[base] ? S.sets[base].ids : [];
+    current = name;
+    load(await api('/api/set', {name, ids, description: '', extends: base && S.sets[base] ? base : null}), true);
+  } catch (err) { alert(err.message); }
+};
+$('deleteSetBtn').onclick = async () => {
+  if (!current || !confirm(`Delete set "${current}"? Questions stay in the bank.`)) return;
+  try { const name = current; current = null; load(await api('/api/set/delete', {name})); } catch (err) { alert(err.message); }
+};
+$('newQBtn').onclick = () => openEditor(null);
+$('qForm').onsubmit = saveQuestion;
+$('qCancel').onclick = () => $('qDialog').close();
+$('qDelete').onclick = async () => {
+  if (!editing || !confirm(`Delete ${editing.id} from the bank?`)) return;
+  try { const data = await api('/api/question/delete', {id: editing.id}); $('qDialog').close(); load(data, true); }
+  catch (err) { $('qError').hidden = false; $('qError').textContent = err.message; }
+};
+document.querySelectorAll('input[name=atype]').forEach(r => r.onchange = () => refreshFires());
+$('qKind').onchange = () => refreshFires();
+$('addChoice').onclick = () => choiceRow();
+$('addCond').onclick = () => condRow();
+
+api('/api/state').then(d => load(d)).catch(err => { document.body.innerHTML = `<p class="error">${esc(err.message)}</p>`; });
+</script>
+</body>
+</html>

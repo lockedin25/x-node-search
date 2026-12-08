@@ -1,0 +1,9 @@
+{
+ "description": "Default screen plus open-source contribution depth: OS2 is only asked when OS1 finds a merged PR into a 5,000+ star repo.",
+ "extends": "default",
+ "remove": [],
+ "add": [
+  "OS1",
+  "OS2"
+ ]
+}

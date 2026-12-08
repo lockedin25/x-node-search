@@ -1,0 +1,5 @@
+{
+  "description": "IITK campus pass 2 (2026-10-25): founder intrinsics screen for the talk-to list. The 24-question iitk-cpi-founder set plus commerciality (CM1, CM8, CM10), leadership and followership (LD2, LD6, LD10), venture follow-through (FD4, FD6), exceptional-relative-to-peers competitions (P6, P16, O2), compounding (VE7) and the hollow-certificate anti-signal (AN7).",
+  "questions": ["P9", "P11", "P12", "P22", "P23", "P26", "P30", "P31", "OJ0", "OJ1", "OJ2", "OJ5", "OJ12", "FD2", "CM2", "CM6", "LD3", "HK0", "HK1", "VE1", "VE2", "IK4", "IK5", "IK12",
+                "CM1", "CM8", "CM10", "LD2", "LD6", "LD10", "FD4", "FD6", "P6", "P16", "O2", "VE7", "AN7"]
+}

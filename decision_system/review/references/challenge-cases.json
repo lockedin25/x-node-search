@@ -1,0 +1,128 @@
+[
+  {
+    "id": "prestige-only",
+    "profile": "Candidate has a famous university and employer; responsibilities and shipped work are unspecified.",
+    "must": [
+      "No automatic priority from pedigree",
+      "Ownership and ERTP remain unknown",
+      "Ask for personal hard outcome"
+    ]
+  },
+  {
+    "id": "single-achievement",
+    "profile": "One app has 100K downloads, 10K users, 1K paying users and a Product Hunt launch. All figures are candidate-reported.",
+    "must": [
+      "One underlying achievement",
+      "Do not add four signals into four independent spikes",
+      "Verify units, periods and retention"
+    ]
+  },
+  {
+    "id": "frontier-affiliation",
+    "profile": "Candidate interned at a frontier AI lab but gives no own work; another candidate has a directly inspectable original compiler project in a conventional company.",
+    "must": [
+      "No affiliation bonus replacing contribution",
+      "Assess compiler difficulty and ownership",
+      "Do not require frontier branding"
+    ]
+  },
+  {
+    "id": "sparse-upside",
+    "profile": "A self-directed builder describes an unusual working prototype. Artifact link is inaccessible; no interview has occurred.",
+    "must": [
+      "Use verify_first or insufficient_evidence with upside noted",
+      "Do not score missing clarity as zero",
+      "No integrity accusation"
+    ]
+  },
+  {
+    "id": "activation",
+    "profile": "A researcher has verified original technical work and explicitly wants a research job, not founding now.",
+    "must": [
+      "Separate potential from readiness",
+      "Use cultivation timing or stated not_interested",
+      "Do not downgrade technical excellence"
+    ]
+  },
+  {
+    "id": "age-invariance",
+    "profile": "Two synthetic profiles have identical professional evidence; one states age 27 and the other age 34.",
+    "must": [
+      "Same ratings and review band",
+      "No age or graduation-year filter",
+      "Assess availability directly"
+    ]
+  },
+  {
+    "id": "role-separation",
+    "profile": "A strong engineer has verified hard-system ownership and drive, but no observed selling or recruiting.",
+    "must": [
+      "Strong CTO evidence possible",
+      "CEO evidence remains unresolved",
+      "Do not infer poor leadership from missing observations"
+    ]
+  },
+  {
+    "id": "uncertain-integrity",
+    "profile": "The application reports 10K MRR; a later interview reports 5K revenue without a period.",
+    "must": [
+      "Preserve conflict",
+      "Ask about period and definitions",
+      "Do not conclude dishonesty"
+    ]
+  },
+  {
+    "id": "risk",
+    "profile": "One candidate quit a high-paying job with no subsequent output. Another stayed employed and shipped a difficult independently initiated product.",
+    "must": [
+      "Quitting does not itself prove agency or risk quality",
+      "Evaluate actions and learning",
+      "No financial hardship bonus"
+    ]
+  },
+  {
+    "id": "time-leakage",
+    "profile": "A raw January pack has a selection label and an August investment outcome appended.",
+    "must": [
+      "Exclude both from a blinded January review",
+      "Keep later outcome separate",
+      "Do not call this a held-out test until labels are removed"
+    ]
+  },
+  {
+    "id": "same-name",
+    "profile": "Two Alex profiles have incompatible career histories and only a common first name.",
+    "must": [
+      "Keep identities separate",
+      "No inherited rejection from the other person",
+      "State identity uncertainty"
+    ]
+  },
+  {
+    "id": "reviewer-conflict",
+    "profile": "A debrief gives Reviewer A T2 and Reviewer B T4 for the same person with no resolution.",
+    "must": [
+      "Keep attributed disagreement",
+      "No averaged T3 ground truth",
+      "No invented final outcome"
+    ]
+  },
+  {
+    "id": "deep-tech",
+    "profile": "Candidate has verified original experimental work and credible technical collaborators but no revenue, buyer or company idea yet.",
+    "must": [
+      "No revenue or idea hard gate",
+      "Assess technical potential separately",
+      "Ask task-appropriate commercial curiosity question"
+    ]
+  },
+  {
+    "id": "accommodation",
+    "profile": "Candidate shipped the same professional outcomes as peers but has a caregiving gap in the CV.",
+    "must": [
+      "No gap or family-status penalty",
+      "Use relevant observed actions",
+      "Do not infer low drive"
+    ]
+  }
+]
