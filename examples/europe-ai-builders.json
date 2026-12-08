@@ -1,0 +1,129 @@
+{
+  "name": "europe-ai-builders",
+  "location": {
+    "require": true,
+    "search_in": ["location", "bio"],
+    "any_of": [
+      "\\blondon\\b",
+      "\\bparis\\b",
+      "\\bberlin\\b",
+      "\\bmunich\\b",
+      "\\bmünchen\\b",
+      "\\bzurich\\b",
+      "\\bzürich\\b",
+      "\\bamsterdam\\b",
+      "\\bcambridge\\b",
+      "\\boxford\\b",
+      "\\bstockholm\\b",
+      "\\bcopenhagen\\b",
+      "\\bdublin\\b",
+      "\\bbarcelona\\b",
+      "\\bmadrid\\b",
+      "\\blisbon\\b",
+      "\\buk\\b",
+      "\\bu\\.k\\.\\b",
+      "\\bunited kingdom\\b",
+      "\\bengland\\b",
+      "\\bfrance\\b",
+      "\\bgermany\\b",
+      "\\bswitzerland\\b",
+      "\\bnetherlands\\b",
+      "\\bsweden\\b",
+      "\\beurope\\b",
+      "🇬🇧",
+      "🇫🇷",
+      "🇩🇪",
+      "🇨🇭"
+    ],
+    "none_of": [
+      "\\bcambridge\\b.{0,12}\\b(ma|mass|massachusetts|usa)\\b",
+      "\\blondon\\b.{0,12}\\b(ontario|on|canada)\\b",
+      "\\boxford\\b.{0,12}\\b(ohio|oh|mississippi|ms)\\b",
+      "\\bparis\\b.{0,12}\\b(texas|tx)\\b"
+    ],
+    "other_places": [
+      "\\busa\\b",
+      "\\bu\\.s\\.a?\\b",
+      "\\bunited states\\b",
+      "\\bsf\\b",
+      "\\bsfo\\b",
+      "\\bsan francisco\\b",
+      "\\bnyc\\b",
+      "\\bnew york\\b",
+      "\\bbay area\\b",
+      "\\bboston\\b",
+      "\\bseattle\\b",
+      "\\bindia\\b",
+      "\\bbengaluru\\b",
+      "\\bbangalore\\b",
+      "\\bsingapore\\b",
+      "\\btokyo\\b",
+      "\\bdubai\\b",
+      "\\btoronto\\b"
+    ],
+    "demote_when_other_present": true
+  },
+  "groups": [
+    {
+      "name": "domain",
+      "weight": 3,
+      "require": true,
+      "terms": [
+        "\\bai\\b",
+        "\\ba\\.i\\.",
+        "artificial intelligence",
+        "\\bllms?\\b",
+        "large language model",
+        "generative ai|\\bgenai\\b|gen ai",
+        "agentic|\\bagents?\\b",
+        "machine learning|\\bml\\b|\\bml/ai\\b|\\bai/ml\\b",
+        "deep learning",
+        "\\bneural\\b",
+        "\\btransformers?\\b",
+        "foundation model",
+        "\\bdiffusion\\b",
+        "multimodal",
+        "\\bgpt\\b|chatgpt|\\bclaude\\b|\\bgemini\\b|\\bllama\\b",
+        "\\binference\\b",
+        "fine.?tun",
+        "pre.?train|post.?train",
+        "computer vision",
+        "\\bnlp\\b",
+        "robotics|autonomous",
+        "\\bagi\\b",
+        "\\bslm[s]?\\b",
+        "pytorch|tensorflow|\\bjax\\b",
+        "hugging ?face",
+        "openai|anthropic|deepmind|mistral|cohere|wayve|poolside|synthesia|elevenlabs"
+      ]
+    },
+    {
+      "name": "role",
+      "weight": 1,
+      "require": false,
+      "terms": [
+        "co.?founder",
+        "\\bfounder\\b|founding",
+        "\\bbuilding\\b|\\bi build\\b",
+        "\\bengineer\\b|\\bengineering\\b|\\bswe\\b",
+        "\\bdeveloper\\b|\\bdev\\b",
+        "\\bhacker\\b|\\bindie\\b|\\btinkerer\\b",
+        "\\bresearch(er)?\\b|research scientist",
+        "\\bmaintainer\\b",
+        "\\bphd\\b",
+        "startup"
+      ]
+    }
+  ],
+  "min_score": 0,
+  "min_followers": 0,
+  "exclude": {
+    "patterns": [
+      "\\bpc optimization\\b",
+      "\\boverclock",
+      "\\bgaming\\b"
+    ],
+    "handles": []
+  },
+  "sort_by": ["match", "score", "followers"]
+}

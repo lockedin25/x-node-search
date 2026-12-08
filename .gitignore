@@ -1,0 +1,13 @@
+runs/
+output/
+*.jsonl
+!examples/sample-accounts.jsonl
+*.jsonl.state
+*.jsonl.state.tmp
+*.log
+*.csv
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/

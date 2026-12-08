@@ -1,0 +1,89 @@
+{
+  "name": "early-career-global-ai",
+  "location": {
+    "require": false
+  },
+  "groups": [
+    {
+      "name": "early_career",
+      "weight": 3,
+      "require": true,
+      "terms": [
+        "\\bstudent\\b",
+        "\\bphd\\b",
+        "\\bundergrad",
+        "\\bgrad student\\b",
+        "\\bintern\\b|\\binternship\\b",
+        "research fellow",
+        "founding engineer",
+        "founding mts",
+        "\\bbatch\\b",
+        "'2[3-7]\\b",
+        "\\b202[3-7]\\b",
+        "open to work",
+        "\\bfellow\\b"
+      ]
+    },
+    {
+      "name": "domain",
+      "weight": 3,
+      "require": true,
+      "terms": [
+        "\\bai\\b",
+        "\\ba\\.i\\.",
+        "artificial intelligence",
+        "\\bllms?\\b",
+        "large language model",
+        "generative ai|\\bgenai\\b",
+        "agentic|\\bagents?\\b",
+        "machine learning|\\bml\\b",
+        "deep learning",
+        "\\bneural\\b",
+        "\\btransformers?\\b",
+        "foundation model",
+        "\\bdiffusion\\b",
+        "multimodal",
+        "\\binference\\b",
+        "fine.?tun|pre.?train|post.?train",
+        "reinforcement learning|\\brl\\b",
+        "computer vision",
+        "\\bnlp\\b",
+        "robotics|autonomous",
+        "\\brag\\b",
+        "pytorch|\\bjax\\b",
+        "hugging ?face"
+      ]
+    },
+    {
+      "name": "role",
+      "weight": 1,
+      "require": false,
+      "terms": [
+        "co.?founder",
+        "\\bfounder\\b|founding",
+        "\\bbuilding\\b|\\bi build\\b",
+        "\\bhacker\\b|\\bindie\\b",
+        "\\bengineer\\b",
+        "\\bresearch(er)?\\b",
+        "\\bmaintainer\\b"
+      ]
+    }
+  ],
+  "min_score": 0,
+  "min_followers": 0,
+  "exclude": {
+    "patterns": [
+      "\\bchief\\b",
+      "\\bvp\\b",
+      "\\bsvp\\b",
+      "\\bevp\\b",
+      "\\bdirector\\b",
+      "managing partner",
+      "general partner",
+      "\\bprofessor\\b",
+      "\\bhead of\\b"
+    ],
+    "handles": []
+  },
+  "sort_by": ["score", "followers"]
+}
